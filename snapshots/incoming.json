@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-02T11:16:40Z",
+  "timestamp_utc": "2026-12-03T13:48:57Z",
   "instruments": [
     {
       "instrument_name": "BTC-26MAR27-40000-C",
@@ -15,9 +15,15 @@
     },
     {
       "instrument_name": "BTC-18DEC26-70000-C",
-      "volume": 23.3,
-      "volume_usd": 4607.56,
-      "open_interest": 128.4
+      "volume": 30.9,
+      "volume_usd": 2357.23,
+      "open_interest": 129.4
+    },
+    {
+      "instrument_name": "BTC-25JUN27-64000-C",
+      "volume": 12.6,
+      "volume_usd": 70803.79,
+      "open_interest": 165.4
     },
     {
       "instrument_name": "BTC-24SEP27-180000-P",
@@ -26,52 +32,46 @@
       "open_interest": 0.1
     },
     {
-      "instrument_name": "BTC-25JUN27-64000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 165.4
-    },
-    {
       "instrument_name": "BTC-29JAN27-73000-C",
-      "volume": 160.2,
-      "volume_usd": 122637.13,
-      "open_interest": 362.0
+      "volume": 114.2,
+      "volume_usd": 63119.95,
+      "open_interest": 413.8
     },
     {
       "instrument_name": "BTC-26MAR27-85000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.9,
+      "volume_usd": 29251.06,
       "open_interest": 69.9
     },
     {
       "instrument_name": "BTC-29JAN27-90000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 274.0
-    },
-    {
-      "instrument_name": "BTC-26MAR27-55000-C",
-      "volume": 0.3,
-      "volume_usd": 2791.17,
-      "open_interest": 61.7
+      "volume": 77.2,
+      "volume_usd": 4286.86,
+      "open_interest": 272.7
     },
     {
       "instrument_name": "BTC-25JUN27-65000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 10.7,
+      "volume_usd": 122000.12,
       "open_interest": 1098.2
     },
     {
+      "instrument_name": "BTC-26MAR27-55000-C",
+      "volume": 63.0,
+      "volume_usd": 392904.05,
+      "open_interest": 61.3
+    },
+    {
       "instrument_name": "BTC-26MAR27-62000-C",
-      "volume": 3.0,
-      "volume_usd": 16340.12,
-      "open_interest": 322.5
+      "volume": 115.7,
+      "volume_usd": 572052.83,
+      "open_interest": 434.1
     },
     {
       "instrument_name": "BTC-26FEB27-70000-C",
-      "volume": 265.8,
-      "volume_usd": 520587.73,
-      "open_interest": 280.6
+      "volume": 52.4,
+      "volume_usd": 51606.79,
+      "open_interest": 283.9
     },
     {
       "instrument_name": "BTC-25JUN27-150000-P",
@@ -99,114 +99,108 @@
     },
     {
       "instrument_name": "BTC-26MAR27-82000-C",
-      "volume": 0.3,
-      "volume_usd": 214.95,
-      "open_interest": 1442.1
+      "volume": 28.5,
+      "volume_usd": 14854.96,
+      "open_interest": 1379.4
     },
     {
       "instrument_name": "BTC-4DEC26-52000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 172.6,
+      "volume_usd": 286899.56,
       "open_interest": 1.8
     },
     {
       "instrument_name": "BTC-25JUN27-88000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 7.5,
+      "volume_usd": 9796.6,
       "open_interest": 83.8
     },
     {
       "instrument_name": "BTC-25DEC26-74000-P",
-      "volume": 0.1,
-      "volume_usd": 1423.58,
+      "volume": 18.0,
+      "volume_usd": 321698.07,
       "open_interest": 783.2
     },
     {
       "instrument_name": "BTC-25JUN27-45000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.1,
+      "volume_usd": 1279.15,
       "open_interest": 35.0
     },
     {
       "instrument_name": "BTC-11DEC26-56000-P",
-      "volume": 517.9,
-      "volume_usd": 322280.45,
-      "open_interest": 763.1
-    },
-    {
-      "instrument_name": "BTC-3DEC26-62000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 10.8
+      "volume": 520.8,
+      "volume_usd": 1381690.0,
+      "open_interest": 956.1
     },
     {
       "instrument_name": "BTC-25JUN27-54000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 13.1,
+      "volume_usd": 106556.43,
       "open_interest": 1.0
     },
     {
-      "instrument_name": "BTC-3DEC26-61000-P",
-      "volume": 43.3,
-      "volume_usd": 46268.05,
-      "open_interest": 44.7
-    },
-    {
       "instrument_name": "BTC-29JAN27-60000-P",
-      "volume": 11.7,
-      "volume_usd": 44246.6,
-      "open_interest": 803.2
+      "volume": 35.1,
+      "volume_usd": 175098.37,
+      "open_interest": 780.6
     },
     {
       "instrument_name": "BTC-25DEC26-84000-C",
-      "volume": 6.6,
-      "volume_usd": 174.46,
+      "volume": 2.0,
+      "volume_usd": 45.84,
       "open_interest": 1058.6
     },
     {
       "instrument_name": "BTC-5DEC26-67000-C",
-      "volume": 2.2,
-      "volume_usd": 99.99,
-      "open_interest": 2.6
+      "volume": 1.5,
+      "volume_usd": 14.25,
+      "open_interest": 3.2
     },
     {
       "instrument_name": "BTC-11DEC26-52000-P",
-      "volume": 142.6,
-      "volume_usd": 34804.39,
-      "open_interest": 625.1
+      "volume": 1163.5,
+      "volume_usd": 1469484.12,
+      "open_interest": 776.0
     },
     {
-      "instrument_name": "BTC-3DEC26-58000-P",
-      "volume": 194.9,
-      "volume_usd": 33923.48,
-      "open_interest": 146.6
+      "instrument_name": "BTC-7DEC26-51000-P",
+      "volume": 194.2,
+      "volume_usd": 268403.55,
+      "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-3DEC26-65000-P",
+      "instrument_name": "BTC-25DEC26-104000-C",
+      "volume": 4.1,
+      "volume_usd": 38.62,
+      "open_interest": 194.0
+    },
+    {
+      "instrument_name": "BTC-24SEP27-60000-C",
+      "volume": 30.6,
+      "volume_usd": 300438.07,
+      "open_interest": 388.3
+    },
+    {
+      "instrument_name": "BTC-29JAN27-72000-C",
+      "volume": 231.8,
+      "volume_usd": 135288.13,
+      "open_interest": 602.8
+    },
+    {
+      "instrument_name": "BTC-7DEC26-57500-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-25DEC26-104000-C",
+      "instrument_name": "BTC-29JAN27-44000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
-      "open_interest": 194.0
+      "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-24SEP27-60000-C",
-      "volume": 53.4,
-      "volume_usd": 598739.41,
-      "open_interest": 360.2
-    },
-    {
-      "instrument_name": "BTC-29JAN27-72000-C",
-      "volume": 86.5,
-      "volume_usd": 78680.48,
-      "open_interest": 650.5
-    },
-    {
-      "instrument_name": "BTC-29JAN27-44000-C",
+      "instrument_name": "BTC-7DEC26-63000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
@@ -231,45 +225,51 @@
     },
     {
       "instrument_name": "BTC-25DEC26-58000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 212.2
+      "volume": 158.5,
+      "volume_usd": 327561.5,
+      "open_interest": 235.8
     },
     {
       "instrument_name": "BTC-29JAN27-104000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.6,
+      "volume_usd": 33.27,
       "open_interest": 119.4
     },
     {
       "instrument_name": "BTC-18DEC26-62000-P",
-      "volume": 2.7,
-      "volume_usd": 8290.97,
+      "volume": 24.0,
+      "volume_usd": 246083.76,
       "open_interest": 86.4
     },
     {
+      "instrument_name": "BTC-7DEC26-56000-P",
+      "volume": 0.2,
+      "volume_usd": 309.63,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-25JUN27-90000-C",
-      "volume": 18.9,
-      "volume_usd": 26356.75,
+      "volume": 3.5,
+      "volume_usd": 3430.92,
       "open_interest": 629.3
     },
     {
-      "instrument_name": "BTC-3DEC26-67000-C",
-      "volume": 40.3,
-      "volume_usd": 559.28,
-      "open_interest": 40.7
+      "instrument_name": "BTC-7DEC26-55000-P",
+      "volume": 21.2,
+      "volume_usd": 40590.43,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-5DEC26-53000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 15.8,
+      "volume_usd": 25034.04,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26MAR27-78000-C",
-      "volume": 52.5,
-      "volume_usd": 67585.84,
-      "open_interest": 771.4
+      "volume": 146.2,
+      "volume_usd": 107575.79,
+      "open_interest": 858.4
     },
     {
       "instrument_name": "BTC-29JAN27-104000-P",
@@ -279,9 +279,15 @@
     },
     {
       "instrument_name": "BTC-29JAN27-95000-C",
-      "volume": 10.0,
-      "volume_usd": 548.54,
+      "volume": 47.9,
+      "volume_usd": 2919.4,
       "open_interest": 57.8
+    },
+    {
+      "instrument_name": "BTC-5DEC26-56500-C",
+      "volume": 15.4,
+      "volume_usd": 7541.36,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-95000-P",
@@ -291,99 +297,105 @@
     },
     {
       "instrument_name": "BTC-29JAN27-79000-P",
-      "volume": 14.4,
-      "volume_usd": 272730.46,
-      "open_interest": 48.8
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 53.0
     },
     {
       "instrument_name": "BTC-5DEC26-58500-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 25.5,
+      "volume_usd": 13018.01,
+      "open_interest": 14.3
     },
     {
       "instrument_name": "BTC-25JUN27-55000-P",
-      "volume": 12.1,
-      "volume_usd": 59393.34,
-      "open_interest": 335.9
+      "volume": 3.4,
+      "volume_usd": 27301.55,
+      "open_interest": 336.1
     },
     {
       "instrument_name": "BTC-26FEB27-63000-C",
-      "volume": 9.5,
-      "volume_usd": 43238.21,
-      "open_interest": 11.5
+      "volume": 139.1,
+      "volume_usd": 295330.17,
+      "open_interest": 20.8
     },
     {
       "instrument_name": "BTC-26MAR27-96000-C",
-      "volume": 0.6,
-      "volume_usd": 147.14,
-      "open_interest": 331.8
+      "volume": 65.5,
+      "volume_usd": 15978.91,
+      "open_interest": 331.0
     },
     {
       "instrument_name": "BTC-6DEC26-63000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 35.6,
+      "volume_usd": 2375.32,
+      "open_interest": 12.4
     },
     {
       "instrument_name": "BTC-29JAN27-57000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 28.8,
+      "volume_usd": 110498.39,
       "open_interest": 3.1
     },
     {
       "instrument_name": "BTC-26FEB27-78000-C",
-      "volume": 0.9,
-      "volume_usd": 664.62,
-      "open_interest": 13.5
+      "volume": 8.8,
+      "volume_usd": 4253.88,
+      "open_interest": 14.0
     },
     {
       "instrument_name": "BTC-24SEP27-108000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 30.1
+      "volume": 27.0,
+      "volume_usd": 28988.46,
+      "open_interest": 39.7
     },
     {
       "instrument_name": "BTC-25DEC26-70000-P",
-      "volume": 0.6,
-      "volume_usd": 5847.27,
-      "open_interest": 3179.7
+      "volume": 31.6,
+      "volume_usd": 543992.99,
+      "open_interest": 3179.3
+    },
+    {
+      "instrument_name": "BTC-5DEC26-50000-P",
+      "volume": 35.4,
+      "volume_usd": 36967.22,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26FEB27-52000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 68.4
+      "volume": 590.0,
+      "volume_usd": 2595228.55,
+      "open_interest": 73.4
     },
     {
       "instrument_name": "BTC-25DEC26-125000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.1,
+      "volume_usd": 0.52,
       "open_interest": 676.1
     },
     {
       "instrument_name": "BTC-25JUN27-40000-P",
-      "volume": 9.7,
-      "volume_usd": 16241.39,
-      "open_interest": 1485.5
+      "volume": 317.5,
+      "volume_usd": 1048788.39,
+      "open_interest": 1471.8
     },
     {
       "instrument_name": "BTC-29JAN27-86000-C",
-      "volume": 1.0,
-      "volume_usd": 107.46,
-      "open_interest": 188.3
+      "volume": 55.7,
+      "volume_usd": 3427.96,
+      "open_interest": 186.9
     },
     {
       "instrument_name": "BTC-25DEC26-100000-C",
-      "volume": 4.6,
-      "volume_usd": 55.31,
+      "volume": 17.3,
+      "volume_usd": 227.57,
       "open_interest": 6505.2
     },
     {
       "instrument_name": "BTC-26FEB27-58000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.1
+      "volume": 13.6,
+      "volume_usd": 68660.06,
+      "open_interest": 7.3
     },
     {
       "instrument_name": "BTC-24SEP27-102000-P",
@@ -393,51 +405,63 @@
     },
     {
       "instrument_name": "BTC-26MAR27-62000-P",
-      "volume": 3.2,
-      "volume_usd": 19983.7,
-      "open_interest": 729.0
+      "volume": 21.6,
+      "volume_usd": 178628.88,
+      "open_interest": 712.6
     },
     {
       "instrument_name": "BTC-4DEC26-62000-P",
-      "volume": 15.0,
-      "volume_usd": 34886.91,
-      "open_interest": 1048.6
+      "volume": 60.1,
+      "volume_usd": 369243.4,
+      "open_interest": 1016.4
     },
     {
       "instrument_name": "BTC-26FEB27-82000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 7.6,
+      "volume_usd": 2208.46,
       "open_interest": 10.6
     },
     {
+      "instrument_name": "BTC-7DEC26-60000-P",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-29JAN27-44000-P",
-      "volume": 128.8,
-      "volume_usd": 84005.58,
-      "open_interest": 251.7
+      "volume": 198.8,
+      "volume_usd": 308963.14,
+      "open_interest": 259.3
     },
     {
       "instrument_name": "BTC-26FEB27-68000-C",
-      "volume": 2.9,
-      "volume_usd": 6523.62,
-      "open_interest": 12.5
+      "volume": 30.3,
+      "volume_usd": 37175.71,
+      "open_interest": 23.7
     },
     {
       "instrument_name": "BTC-5DEC26-56000-P",
-      "volume": 9.1,
-      "volume_usd": 2140.25,
-      "open_interest": 8.9
+      "volume": 82.3,
+      "volume_usd": 100232.76,
+      "open_interest": 25.9
     },
     {
       "instrument_name": "BTC-4DEC26-55000-P",
-      "volume": 179.9,
-      "volume_usd": 16591.34,
-      "open_interest": 787.7
+      "volume": 495.5,
+      "volume_usd": 433281.97,
+      "open_interest": 672.6
+    },
+    {
+      "instrument_name": "BTC-26FEB27-42000-C",
+      "volume": 0.2,
+      "volume_usd": 2617.65,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26FEB27-71000-C",
-      "volume": 2.8,
-      "volume_usd": 4355.72,
-      "open_interest": 33.3
+      "volume": 20.8,
+      "volume_usd": 19460.47,
+      "open_interest": 36.3
     },
     {
       "instrument_name": "BTC-25JUN27-135000-P",
@@ -452,22 +476,22 @@
       "open_interest": 4.0
     },
     {
-      "instrument_name": "BTC-3DEC26-53000-C",
+      "instrument_name": "BTC-5DEC26-52500-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-58000-P",
-      "volume": 50.6,
-      "volume_usd": 88705.28,
-      "open_interest": 3095.0
+      "volume": 676.5,
+      "volume_usd": 3393344.49,
+      "open_interest": 3011.3
     },
     {
       "instrument_name": "BTC-11DEC26-70000-C",
-      "volume": 7.2,
-      "volume_usd": 576.13,
-      "open_interest": 479.4
+      "volume": 25.5,
+      "volume_usd": 1055.95,
+      "open_interest": 474.7
     },
     {
       "instrument_name": "BTC-18DEC26-68000-P",
@@ -477,9 +501,9 @@
     },
     {
       "instrument_name": "BTC-11DEC26-50000-P",
-      "volume": 51.8,
-      "volume_usd": 8407.34,
-      "open_interest": 605.2
+      "volume": 2322.6,
+      "volume_usd": 2676276.83,
+      "open_interest": 668.9
     },
     {
       "instrument_name": "BTC-24SEP27-85000-P",
@@ -489,39 +513,51 @@
     },
     {
       "instrument_name": "BTC-6DEC26-53000-C",
+      "volume": 30.7,
+      "volume_usd": 41752.08,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-4DEC26-64000-C",
+      "volume": 67.1,
+      "volume_usd": 1036.02,
+      "open_interest": 1003.7
+    },
+    {
+      "instrument_name": "BTC-7DEC26-61000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-4DEC26-64000-C",
-      "volume": 332.5,
-      "volume_usd": 33901.0,
-      "open_interest": 1027.1
-    },
-    {
       "instrument_name": "BTC-25DEC26-220000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.1,
+      "volume_usd": 0.52,
       "open_interest": 194.4
     },
     {
       "instrument_name": "BTC-26MAR27-80000-C",
-      "volume": 34.1,
-      "volume_usd": 34226.75,
-      "open_interest": 2262.9
+      "volume": 316.3,
+      "volume_usd": 219705.06,
+      "open_interest": 2303.5
     },
     {
       "instrument_name": "BTC-25DEC26-56000-P",
-      "volume": 303.9,
-      "volume_usd": 358323.64,
-      "open_interest": 4261.1
+      "volume": 3454.7,
+      "volume_usd": 20736424.56,
+      "open_interest": 4255.5
+    },
+    {
+      "instrument_name": "BTC-7DEC26-53000-P",
+      "volume": 66.9,
+      "volume_usd": 54370.19,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-11DEC26-58000-P",
-      "volume": 568.7,
-      "volume_usd": 582123.32,
-      "open_interest": 1278.6
+      "volume": 233.6,
+      "volume_usd": 627565.06,
+      "open_interest": 1485.1
     },
     {
       "instrument_name": "BTC-25DEC26-140000-C",
@@ -531,69 +567,75 @@
     },
     {
       "instrument_name": "BTC-4DEC26-54000-P",
-      "volume": 33.8,
-      "volume_usd": 2486.24,
-      "open_interest": 553.3
+      "volume": 212.6,
+      "volume_usd": 211718.47,
+      "open_interest": 547.6
     },
     {
       "instrument_name": "BTC-25DEC26-76000-P",
-      "volume": 6.1,
-      "volume_usd": 98868.9,
+      "volume": 0.2,
+      "volume_usd": 4780.84,
       "open_interest": 677.3
     },
     {
       "instrument_name": "BTC-25DEC26-250000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.1,
+      "volume_usd": 0.52,
       "open_interest": 1221.3
     },
     {
       "instrument_name": "BTC-25JUN27-85000-C",
-      "volume": 5.4,
-      "volume_usd": 10314.27,
+      "volume": 5.2,
+      "volume_usd": 6746.41,
       "open_interest": 343.7
     },
     {
       "instrument_name": "BTC-25JUN27-45000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 588.1
+      "volume": 1082.3,
+      "volume_usd": 4981222.2,
+      "open_interest": 588.7
     },
     {
       "instrument_name": "BTC-6DEC26-66000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.2,
+      "volume_usd": 2518.58,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25JUN27-106000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 122.2
+      "volume": 1.1,
+      "volume_usd": 522.14,
+      "open_interest": 121.8
     },
     {
       "instrument_name": "BTC-26MAR27-70000-C",
-      "volume": 2.9,
-      "volume_usd": 7467.11,
-      "open_interest": 1109.2
+      "volume": 79.5,
+      "volume_usd": 135181.87,
+      "open_interest": 1024.8
+    },
+    {
+      "instrument_name": "BTC-6DEC26-51000-C",
+      "volume": 2.5,
+      "volume_usd": 8319.5,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-4DEC26-60500-C",
-      "volume": 32.2,
-      "volume_usd": 31291.84,
-      "open_interest": 52.9
+      "volume": 90.8,
+      "volume_usd": 12677.18,
+      "open_interest": 81.2
     },
     {
       "instrument_name": "BTC-29JAN27-40000-P",
-      "volume": 577.0,
-      "volume_usd": 217257.95,
-      "open_interest": 2127.0
+      "volume": 1487.8,
+      "volume_usd": 1585240.1,
+      "open_interest": 2744.4
     },
     {
       "instrument_name": "BTC-5DEC26-61500-C",
-      "volume": 10.8,
-      "volume_usd": 8165.35,
-      "open_interest": 17.5
+      "volume": 18.0,
+      "volume_usd": 4043.06,
+      "open_interest": 35.3
     },
     {
       "instrument_name": "BTC-25JUN27-108000-C",
@@ -603,27 +645,45 @@
     },
     {
       "instrument_name": "BTC-11DEC26-40000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 30.7,
+      "volume_usd": 537193.54,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-5DEC26-52000-P",
+      "volume": 783.0,
+      "volume_usd": 335292.02,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-6DEC26-54000-P",
+      "volume": 591.9,
+      "volume_usd": 1008931.79,
+      "open_interest": 192.1
+    },
+    {
+      "instrument_name": "BTC-26FEB27-90000-C",
+      "volume": 55.2,
+      "volume_usd": 6086.63,
+      "open_interest": 29.9
+    },
+    {
+      "instrument_name": "BTC-4DEC26-61000-C",
+      "volume": 178.1,
+      "volume_usd": 24904.49,
+      "open_interest": 492.7
+    },
+    {
+      "instrument_name": "BTC-6DEC26-53500-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-26FEB27-90000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 29.7
-    },
-    {
-      "instrument_name": "BTC-4DEC26-61000-C",
-      "volume": 366.1,
-      "volume_usd": 166026.72,
-      "open_interest": 590.0
+      "instrument_name": "BTC-18DEC26-48000-P",
+      "volume": 101.6,
+      "volume_usd": 179748.13,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-5DEC26-66000-P",
@@ -633,9 +693,9 @@
     },
     {
       "instrument_name": "BTC-11DEC26-64000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 10.2
+      "volume": 0.5,
+      "volume_usd": 2491.28,
+      "open_interest": 10.7
     },
     {
       "instrument_name": "BTC-25JUN27-115000-P",
@@ -645,62 +705,62 @@
     },
     {
       "instrument_name": "BTC-26MAR27-45000-P",
-      "volume": 100.3,
-      "volume_usd": 138069.28,
-      "open_interest": 1148.1
+      "volume": 294.2,
+      "volume_usd": 789352.5,
+      "open_interest": 1153.2
     },
     {
       "instrument_name": "BTC-4DEC26-52000-P",
-      "volume": 33.2,
-      "volume_usd": 1414.13,
-      "open_interest": 616.6
+      "volume": 588.5,
+      "volume_usd": 509517.14,
+      "open_interest": 613.7
     },
     {
       "instrument_name": "BTC-5DEC26-63000-C",
-      "volume": 9.4,
-      "volume_usd": 4183.34,
-      "open_interest": 9.5
+      "volume": 4.4,
+      "volume_usd": 366.07,
+      "open_interest": 14.2
     },
     {
       "instrument_name": "BTC-29JAN27-102000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 4.8,
+      "volume_usd": 128.39,
       "open_interest": 98.6
     },
     {
       "instrument_name": "BTC-25DEC26-65000-P",
-      "volume": 0.3,
-      "volume_usd": 1710.74,
-      "open_interest": 1280.3
+      "volume": 6.5,
+      "volume_usd": 79915.86,
+      "open_interest": 1280.4
     },
     {
       "instrument_name": "BTC-5DEC26-54000-P",
-      "volume": 8.7,
-      "volume_usd": 862.58,
-      "open_interest": 9.2
+      "volume": 42.8,
+      "volume_usd": 51073.19,
+      "open_interest": 17.1
     },
     {
       "instrument_name": "BTC-5DEC26-62000-C",
-      "volume": 26.9,
-      "volume_usd": 14777.61,
-      "open_interest": 49.6
+      "volume": 15.6,
+      "volume_usd": 491.99,
+      "open_interest": 53.1
     },
     {
       "instrument_name": "BTC-24SEP27-40000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 73.6,
+      "volume_usd": 252883.86,
       "open_interest": 1235.2
     },
     {
       "instrument_name": "BTC-25DEC26-61000-C",
-      "volume": 0.1,
-      "volume_usd": 205.8,
-      "open_interest": 0.0
+      "volume": 110.9,
+      "volume_usd": 137810.55,
+      "open_interest": 46.0
     },
     {
       "instrument_name": "BTC-25JUN27-130000-C",
-      "volume": 0.4,
-      "volume_usd": 82.73,
+      "volume": 10.4,
+      "volume_usd": 2655.4,
       "open_interest": 947.3
     },
     {
@@ -711,15 +771,15 @@
     },
     {
       "instrument_name": "BTC-26FEB27-65000-C",
-      "volume": 1.0,
-      "volume_usd": 3397.18,
-      "open_interest": 2.2
+      "volume": 25.3,
+      "volume_usd": 51323.17,
+      "open_interest": 3.4
     },
     {
       "instrument_name": "BTC-6DEC26-59000-P",
-      "volume": 27.5,
-      "volume_usd": 22481.16,
-      "open_interest": 0.0
+      "volume": 49.4,
+      "volume_usd": 36215.23,
+      "open_interest": 78.8
     },
     {
       "instrument_name": "BTC-25DEC26-135000-P",
@@ -729,21 +789,21 @@
     },
     {
       "instrument_name": "BTC-26MAR27-105000-C",
-      "volume": 1.0,
-      "volume_usd": 140.11,
+      "volume": 3.8,
+      "volume_usd": 648.12,
       "open_interest": 335.5
     },
     {
       "instrument_name": "BTC-26MAR27-100000-P",
       "volume": 0.1,
-      "volume_usd": 3927.35,
-      "open_interest": 12.9
+      "volume_usd": 4718.05,
+      "open_interest": 13.0
     },
     {
       "instrument_name": "BTC-6DEC26-57000-P",
-      "volume": 0.1,
-      "volume_usd": 35.71,
-      "open_interest": 0.0
+      "volume": 173.4,
+      "volume_usd": 184722.64,
+      "open_interest": 116.8
     },
     {
       "instrument_name": "BTC-24SEP27-160000-P",
@@ -759,9 +819,15 @@
     },
     {
       "instrument_name": "BTC-25DEC26-20000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 3592.5
+      "volume": 405.2,
+      "volume_usd": 17872.09,
+      "open_interest": 3602.5
+    },
+    {
+      "instrument_name": "BTC-6DEC26-57500-C",
+      "volume": 18.7,
+      "volume_usd": 11884.13,
+      "open_interest": 1.3
     },
     {
       "instrument_name": "BTC-24SEP27-200000-P",
@@ -777,39 +843,45 @@
     },
     {
       "instrument_name": "BTC-25JUN27-80000-C",
-      "volume": 13.1,
-      "volume_usd": 34394.38,
-      "open_interest": 479.3
+      "volume": 20.0,
+      "volume_usd": 41259.42,
+      "open_interest": 487.5
     },
     {
       "instrument_name": "BTC-29JAN27-91000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 4.9,
+      "volume_usd": 360.36,
       "open_interest": 56.3
     },
     {
+      "instrument_name": "BTC-7DEC26-56500-C",
+      "volume": 13.3,
+      "volume_usd": 6312.73,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-24SEP27-66000-C",
-      "volume": 0.1,
-      "volume_usd": 853.62,
+      "volume": 0.8,
+      "volume_usd": 4563.62,
       "open_interest": 31.9
     },
     {
       "instrument_name": "BTC-6DEC26-58500-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 28.9,
+      "volume_usd": 15411.05,
+      "open_interest": 13.2
     },
     {
       "instrument_name": "BTC-26MAR27-140000-C",
-      "volume": 160.0,
-      "volume_usd": 6608.91,
-      "open_interest": 1040.0
+      "volume": 8.6,
+      "volume_usd": 505.18,
+      "open_interest": 1038.4
     },
     {
       "instrument_name": "BTC-29JAN27-91000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 0.4,
+      "volume_usd": 12466.95,
+      "open_interest": 0.4
     },
     {
       "instrument_name": "BTC-26FEB27-71000-P",
@@ -819,81 +891,87 @@
     },
     {
       "instrument_name": "BTC-25DEC26-62000-C",
-      "volume": 606.6,
-      "volume_usd": 1199044.53,
-      "open_interest": 1817.0
-    },
-    {
-      "instrument_name": "BTC-24SEP27-58000-P",
-      "volume": 0.2,
-      "volume_usd": 1434.9,
-      "open_interest": 17.3
+      "volume": 2664.3,
+      "volume_usd": 1434782.43,
+      "open_interest": 1714.3
     },
     {
       "instrument_name": "BTC-18DEC26-60000-P",
-      "volume": 3.0,
-      "volume_usd": 6775.0,
-      "open_interest": 202.0
+      "volume": 53.6,
+      "volume_usd": 343487.35,
+      "open_interest": 204.8
+    },
+    {
+      "instrument_name": "BTC-24SEP27-58000-P",
+      "volume": 55.9,
+      "volume_usd": 509834.18,
+      "open_interest": 17.2
     },
     {
       "instrument_name": "BTC-24SEP27-92000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.1,
+      "volume_usd": 154.7,
       "open_interest": 76.0
     },
     {
       "instrument_name": "BTC-25JUN27-135000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 69.3,
+      "volume_usd": 12218.73,
       "open_interest": 162.1
     },
     {
       "instrument_name": "BTC-25JUN27-82000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.0,
+      "volume_usd": 1435.52,
       "open_interest": 152.6
     },
     {
       "instrument_name": "BTC-6DEC26-58000-P",
-      "volume": 6.9,
-      "volume_usd": 3495.68,
-      "open_interest": 0.0
+      "volume": 3.1,
+      "volume_usd": 2868.5,
+      "open_interest": 9.0
     },
     {
       "instrument_name": "BTC-25JUN27-110000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 230.0
+      "volume": 8.0,
+      "volume_usd": 3764.83,
+      "open_interest": 229.6
     },
     {
       "instrument_name": "BTC-25JUN27-85000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 11.7,
+      "volume_usd": 380759.47,
       "open_interest": 124.7
     },
     {
       "instrument_name": "BTC-26MAR27-108000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.5,
+      "volume_usd": 58.53,
       "open_interest": 305.1
     },
     {
+      "instrument_name": "BTC-5DEC26-47000-C",
+      "volume": 0.8,
+      "volume_usd": 3916.87,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-5DEC26-60000-P",
-      "volume": 0.4,
-      "volume_usd": 347.74,
-      "open_interest": 7.6
+      "volume": 5.9,
+      "volume_usd": 7909.16,
+      "open_interest": 10.3
     },
     {
       "instrument_name": "BTC-25JUN27-104000-C",
-      "volume": 0.3,
-      "volume_usd": 179.51,
-      "open_interest": 166.8
+      "volume": 1.0,
+      "volume_usd": 517.16,
+      "open_interest": 166.6
     },
     {
       "instrument_name": "BTC-25DEC26-60000-C",
-      "volume": 654.5,
-      "volume_usd": 1783849.52,
-      "open_interest": 2453.5
+      "volume": 3376.7,
+      "volume_usd": 3556822.44,
+      "open_interest": 3081.8
     },
     {
       "instrument_name": "BTC-26FEB27-72000-P",
@@ -902,69 +980,99 @@
       "open_interest": 0.3
     },
     {
-      "instrument_name": "BTC-18DEC26-68000-C",
-      "volume": 355.5,
-      "volume_usd": 108896.28,
-      "open_interest": 378.8
+      "instrument_name": "BTC-29JAN27-49000-P",
+      "volume": 1.1,
+      "volume_usd": 4228.17,
+      "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-3DEC26-60500-C",
-      "volume": 220.6,
-      "volume_usd": 87824.29,
-      "open_interest": 32.4
+      "instrument_name": "BTC-7DEC26-63000-C",
+      "volume": 3.6,
+      "volume_usd": 169.85,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-18DEC26-68000-C",
+      "volume": 91.1,
+      "volume_usd": 10453.86,
+      "open_interest": 383.3
     },
     {
       "instrument_name": "BTC-24SEP27-74000-P",
-      "volume": 1.0,
-      "volume_usd": 16174.85,
-      "open_interest": 28.5
+      "volume": 6.1,
+      "volume_usd": 108015.09,
+      "open_interest": 34.5
     },
     {
-      "instrument_name": "BTC-26MAR27-55000-P",
-      "volume": 8.4,
-      "volume_usd": 28984.88,
-      "open_interest": 2815.7
-    },
-    {
-      "instrument_name": "BTC-25JUN27-150000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 332.4
-    },
-    {
-      "instrument_name": "BTC-29JAN27-65000-C",
-      "volume": 45.0,
-      "volume_usd": 112276.51,
-      "open_interest": 422.8
-    },
-    {
-      "instrument_name": "BTC-26FEB27-56000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 2.1
-    },
-    {
-      "instrument_name": "BTC-6DEC26-59500-P",
+      "instrument_name": "BTC-7DEC26-46000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
+      "instrument_name": "BTC-26MAR27-55000-P",
+      "volume": 143.8,
+      "volume_usd": 636089.64,
+      "open_interest": 2803.6
+    },
+    {
+      "instrument_name": "BTC-25JUN27-150000-C",
+      "volume": 10.0,
+      "volume_usd": 1916.01,
+      "open_interest": 332.4
+    },
+    {
+      "instrument_name": "BTC-29JAN27-65000-C",
+      "volume": 31.4,
+      "volume_usd": 40902.9,
+      "open_interest": 420.9
+    },
+    {
+      "instrument_name": "BTC-26FEB27-56000-C",
+      "volume": 28.4,
+      "volume_usd": 127377.29,
+      "open_interest": 2.1
+    },
+    {
+      "instrument_name": "BTC-6DEC26-59500-P",
+      "volume": 40.9,
+      "volume_usd": 48752.99,
+      "open_interest": 38.6
+    },
+    {
       "instrument_name": "BTC-4DEC26-59000-P",
-      "volume": 56.7,
-      "volume_usd": 30944.52,
-      "open_interest": 337.4
+      "volume": 253.2,
+      "volume_usd": 170976.82,
+      "open_interest": 525.7
+    },
+    {
+      "instrument_name": "BTC-6DEC26-48000-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-5DEC26-49000-P",
+      "volume": 178.0,
+      "volume_usd": 100113.1,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-6DEC26-45000-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-5DEC26-58000-P",
-      "volume": 11.2,
-      "volume_usd": 4941.78,
-      "open_interest": 9.2
+      "volume": 39.9,
+      "volume_usd": 42633.98,
+      "open_interest": 35.8
     },
     {
       "instrument_name": "BTC-26FEB27-50000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 14.3,
+      "volume_usd": 95553.34,
       "open_interest": 0.0
     },
     {
@@ -975,15 +1083,15 @@
     },
     {
       "instrument_name": "BTC-5DEC26-59000-C",
-      "volume": 15.0,
-      "volume_usd": 26155.1,
-      "open_interest": 0.0
+      "volume": 63.3,
+      "volume_usd": 48545.47,
+      "open_interest": 66.7
     },
     {
       "instrument_name": "BTC-11DEC26-66000-C",
-      "volume": 5.6,
-      "volume_usd": 1682.1,
-      "open_interest": 1098.9
+      "volume": 20.7,
+      "volume_usd": 2478.91,
+      "open_interest": 1096.4
     },
     {
       "instrument_name": "BTC-26MAR27-106000-P",
@@ -992,33 +1100,45 @@
       "open_interest": 0.1
     },
     {
-      "instrument_name": "BTC-4DEC26-60000-P",
-      "volume": 167.7,
-      "volume_usd": 115737.34,
-      "open_interest": 3050.8
-    },
-    {
-      "instrument_name": "BTC-5DEC26-61000-P",
-      "volume": 25.6,
-      "volume_usd": 30375.03,
-      "open_interest": 25.4
-    },
-    {
-      "instrument_name": "BTC-18DEC26-61000-P",
-      "volume": 21.5,
-      "volume_usd": 59870.11,
-      "open_interest": 178.0
-    },
-    {
-      "instrument_name": "BTC-6DEC26-61500-C",
-      "volume": 30.1,
-      "volume_usd": 16298.18,
+      "instrument_name": "BTC-5DEC26-48000-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
+      "instrument_name": "BTC-4DEC26-60000-P",
+      "volume": 107.4,
+      "volume_usd": 152756.49,
+      "open_interest": 2944.7
+    },
+    {
+      "instrument_name": "BTC-5DEC26-61000-P",
+      "volume": 0.2,
+      "volume_usd": 395.19,
+      "open_interest": 25.6
+    },
+    {
+      "instrument_name": "BTC-7DEC26-50000-P",
+      "volume": 132.1,
+      "volume_usd": 187965.22,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-18DEC26-61000-P",
+      "volume": 2.6,
+      "volume_usd": 17800.33,
+      "open_interest": 181.3
+    },
+    {
+      "instrument_name": "BTC-6DEC26-61500-C",
+      "volume": 87.4,
+      "volume_usd": 8890.33,
+      "open_interest": 55.4
+    },
+    {
       "instrument_name": "BTC-4DEC26-55000-C",
-      "volume": 5.7,
-      "volume_usd": 26843.51,
+      "volume": 308.7,
+      "volume_usd": 164022.99,
       "open_interest": 3.4
     },
     {
@@ -1029,56 +1149,56 @@
     },
     {
       "instrument_name": "BTC-6DEC26-53000-P",
-      "volume": 1.0,
-      "volume_usd": 71.57,
-      "open_interest": 0.0
+      "volume": 95.6,
+      "volume_usd": 115060.09,
+      "open_interest": 7.4
     },
     {
-      "instrument_name": "BTC-3DEC26-56500-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "instrument_name": "BTC-7DEC26-53500-C",
+      "volume": 4.3,
+      "volume_usd": 4759.02,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-4DEC26-58000-P",
-      "volume": 1769.5,
-      "volume_usd": 531347.81,
-      "open_interest": 2223.3
-    },
-    {
-      "instrument_name": "BTC-29JAN27-62000-C",
-      "volume": 1115.7,
-      "volume_usd": 3929196.19,
-      "open_interest": 400.8
+      "volume": 985.7,
+      "volume_usd": 625826.97,
+      "open_interest": 1859.3
     },
     {
       "instrument_name": "BTC-4DEC26-63000-P",
-      "volume": 0.2,
-      "volume_usd": 527.81,
+      "volume": 0.0,
+      "volume_usd": 0.0,
       "open_interest": 423.1
     },
     {
+      "instrument_name": "BTC-29JAN27-62000-C",
+      "volume": 473.5,
+      "volume_usd": 1011700.74,
+      "open_interest": 1023.5
+    },
+    {
       "instrument_name": "BTC-29JAN27-63000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 96.1
+      "volume": 1.2,
+      "volume_usd": 7806.31,
+      "open_interest": 95.2
     },
     {
       "instrument_name": "BTC-4DEC26-61500-P",
-      "volume": 0.2,
-      "volume_usd": 247.58,
+      "volume": 0.0,
+      "volume_usd": 0.0,
       "open_interest": 1.3
     },
     {
       "instrument_name": "BTC-25DEC26-80000-C",
-      "volume": 164.3,
-      "volume_usd": 7703.13,
-      "open_interest": 8474.9
+      "volume": 140.7,
+      "volume_usd": 5257.82,
+      "open_interest": 8487.0
     },
     {
       "instrument_name": "BTC-24SEP27-80000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.8,
+      "volume_usd": 51315.26,
       "open_interest": 533.0
     },
     {
@@ -1101,9 +1221,9 @@
     },
     {
       "instrument_name": "BTC-4DEC26-67000-C",
-      "volume": 42.8,
-      "volume_usd": 988.72,
-      "open_interest": 550.0
+      "volume": 3.6,
+      "volume_usd": 20.8,
+      "open_interest": 557.2
     },
     {
       "instrument_name": "BTC-4DEC26-45000-C",
@@ -1112,28 +1232,34 @@
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-26MAR27-60000-C",
-      "volume": 101.1,
-      "volume_usd": 678285.42,
-      "open_interest": 1073.8
-    },
-    {
       "instrument_name": "BTC-25DEC26-170000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.1
     },
     {
+      "instrument_name": "BTC-26MAR27-60000-C",
+      "volume": 164.9,
+      "volume_usd": 743790.27,
+      "open_interest": 1099.5
+    },
+    {
       "instrument_name": "BTC-4DEC26-56000-P",
-      "volume": 32.8,
-      "volume_usd": 3402.28,
-      "open_interest": 383.2
+      "volume": 752.5,
+      "volume_usd": 378852.04,
+      "open_interest": 464.1
+    },
+    {
+      "instrument_name": "BTC-6DEC26-48000-P",
+      "volume": 27.2,
+      "volume_usd": 25961.14,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26FEB27-80000-C",
-      "volume": 500.8,
-      "volume_usd": 292223.34,
-      "open_interest": 512.1
+      "volume": 56.2,
+      "volume_usd": 15408.23,
+      "open_interest": 512.7
     },
     {
       "instrument_name": "BTC-24SEP27-104000-P",
@@ -1142,52 +1268,46 @@
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-3DEC26-57500-P",
-      "volume": 100.8,
-      "volume_usd": 10521.07,
-      "open_interest": 101.2
-    },
-    {
-      "instrument_name": "BTC-3DEC26-58000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 9.0
+      "instrument_name": "BTC-29JAN27-35000-P",
+      "volume": 1325.1,
+      "volume_usd": 762497.86,
+      "open_interest": 267.6
     },
     {
       "instrument_name": "BTC-26FEB27-40000-P",
-      "volume": 0.1,
-      "volume_usd": 62.64,
+      "volume": 124.3,
+      "volume_usd": 198790.13,
       "open_interest": 0.1
     },
     {
       "instrument_name": "BTC-25DEC26-72000-C",
-      "volume": 4.5,
-      "volume_usd": 917.72,
-      "open_interest": 2587.5
+      "volume": 39.0,
+      "volume_usd": 3606.11,
+      "open_interest": 2588.3
     },
     {
       "instrument_name": "BTC-25DEC26-40000-P",
-      "volume": 282.1,
-      "volume_usd": 32234.9,
-      "open_interest": 5567.6
-    },
-    {
-      "instrument_name": "BTC-24SEP27-70000-P",
-      "volume": 0.5,
-      "volume_usd": 6614.03,
-      "open_interest": 205.4
+      "volume": 1586.1,
+      "volume_usd": 1220562.38,
+      "open_interest": 5605.7
     },
     {
       "instrument_name": "BTC-26FEB27-64000-P",
-      "volume": 1.0,
-      "volume_usd": 6293.18,
+      "volume": 0.1,
+      "volume_usd": 1418.41,
       "open_interest": 1.0
     },
     {
+      "instrument_name": "BTC-24SEP27-70000-P",
+      "volume": 0.7,
+      "volume_usd": 12324.12,
+      "open_interest": 205.4
+    },
+    {
       "instrument_name": "BTC-18DEC26-58000-P",
-      "volume": 501.7,
-      "volume_usd": 690687.41,
-      "open_interest": 667.6
+      "volume": 236.4,
+      "volume_usd": 999593.34,
+      "open_interest": 715.3
     },
     {
       "instrument_name": "BTC-25DEC26-135000-C",
@@ -1196,33 +1316,45 @@
       "open_interest": 1627.3
     },
     {
-      "instrument_name": "BTC-11DEC26-62000-P",
-      "volume": 12.1,
-      "volume_usd": 27812.38,
-      "open_interest": 546.7
-    },
-    {
-      "instrument_name": "BTC-6DEC26-60500-P",
+      "instrument_name": "BTC-6DEC26-54500-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-11DEC26-56000-C",
-      "volume": 4.6,
-      "volume_usd": 21494.04,
-      "open_interest": 11.9
+      "instrument_name": "BTC-11DEC26-62000-P",
+      "volume": 38.3,
+      "volume_usd": 179400.71,
+      "open_interest": 550.4
     },
     {
-      "instrument_name": "BTC-3DEC26-63000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.5
+      "instrument_name": "BTC-6DEC26-60500-P",
+      "volume": 1.2,
+      "volume_usd": 1579.66,
+      "open_interest": 1.2
+    },
+    {
+      "instrument_name": "BTC-11DEC26-56000-C",
+      "volume": 221.6,
+      "volume_usd": 339480.32,
+      "open_interest": 15.5
+    },
+    {
+      "instrument_name": "BTC-7DEC26-49000-C",
+      "volume": 3.0,
+      "volume_usd": 15523.63,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-7DEC26-51000-C",
+      "volume": 30.3,
+      "volume_usd": 74775.88,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-24SEP27-135000-C",
-      "volume": 1.3,
-      "volume_usd": 608.74,
+      "volume": 2.1,
+      "volume_usd": 900.31,
       "open_interest": 103.2
     },
     {
@@ -1233,50 +1365,50 @@
     },
     {
       "instrument_name": "BTC-6DEC26-65000-C",
-      "volume": 6.0,
-      "volume_usd": 285.9,
-      "open_interest": 0.0
+      "volume": 0.8,
+      "volume_usd": 10.25,
+      "open_interest": 7.1
     },
     {
       "instrument_name": "BTC-18DEC26-59000-P",
-      "volume": 32.6,
-      "volume_usd": 63705.03,
-      "open_interest": 133.8
+      "volume": 63.2,
+      "volume_usd": 296221.34,
+      "open_interest": 145.0
     },
     {
       "instrument_name": "BTC-11DEC26-40000-P",
-      "volume": 104.0,
-      "volume_usd": 2959.2,
-      "open_interest": 523.9
+      "volume": 2493.6,
+      "volume_usd": 599708.07,
+      "open_interest": 525.4
     },
     {
       "instrument_name": "BTC-24SEP27-120000-C",
-      "volume": 37.1,
-      "volume_usd": 25503.68,
-      "open_interest": 106.3
+      "volume": 14.5,
+      "volume_usd": 9104.36,
+      "open_interest": 106.4
     },
     {
       "instrument_name": "BTC-25JUN27-68000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 152.3
+      "volume": 24.9,
+      "volume_usd": 380593.73,
+      "open_interest": 165.2
     },
     {
       "instrument_name": "BTC-25DEC26-85000-P",
-      "volume": 5.0,
-      "volume_usd": 121305.06,
-      "open_interest": 736.1
+      "volume": 14.2,
+      "volume_usd": 364267.65,
+      "open_interest": 749.8
     },
     {
       "instrument_name": "BTC-25DEC26-84000-P",
-      "volume": 8.0,
-      "volume_usd": 180923.58,
+      "volume": 3.1,
+      "volume_usd": 99890.93,
       "open_interest": 248.9
     },
     {
       "instrument_name": "BTC-4DEC26-50000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 14.2,
+      "volume_usd": 42276.75,
       "open_interest": 0.1
     },
     {
@@ -1287,33 +1419,39 @@
     },
     {
       "instrument_name": "BTC-29JAN27-51000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 77.0,
+      "volume_usd": 487781.43,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-29JAN27-69000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 112.4
+      "volume": 5.1,
+      "volume_usd": 90881.17,
+      "open_interest": 112.7
+    },
+    {
+      "instrument_name": "BTC-6DEC26-47000-P",
+      "volume": 6.8,
+      "volume_usd": 6237.45,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-4DEC26-59000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 142.9
+      "volume": 123.6,
+      "volume_usd": 33028.06,
+      "open_interest": 174.1
+    },
+    {
+      "instrument_name": "BTC-25JUN27-72000-C",
+      "volume": 1.5,
+      "volume_usd": 3908.8,
+      "open_interest": 97.6
     },
     {
       "instrument_name": "BTC-29JAN27-98000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 153.1
-    },
-    {
-      "instrument_name": "BTC-25JUN27-72000-C",
-      "volume": 1.5,
-      "volume_usd": 6801.86,
-      "open_interest": 97.6
     },
     {
       "instrument_name": "BTC-29JAN27-85000-P",
@@ -1323,33 +1461,45 @@
     },
     {
       "instrument_name": "BTC-4DEC26-66000-C",
-      "volume": 7.6,
-      "volume_usd": 206.64,
-      "open_interest": 1064.3
+      "volume": 39.2,
+      "volume_usd": 420.9,
+      "open_interest": 1049.8
+    },
+    {
+      "instrument_name": "BTC-18DEC26-40000-P",
+      "volume": 128.1,
+      "volume_usd": 89723.85,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-24SEP27-84000-C",
+      "volume": 136.3,
+      "volume_usd": 329026.69,
+      "open_interest": 740.7
+    },
+    {
+      "instrument_name": "BTC-29JAN27-35000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
-      "open_interest": 740.0
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-24SEP27-62000-P",
-      "volume": 5.3,
-      "volume_usd": 48454.36,
-      "open_interest": 55.0
+      "volume": 10.6,
+      "volume_usd": 144429.92,
+      "open_interest": 55.1
     },
     {
       "instrument_name": "BTC-25JUN27-110000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 2.0,
+      "volume_usd": 110544.69,
       "open_interest": 5.3
     },
     {
       "instrument_name": "BTC-29JAN27-87000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 242.8
+      "volume": 9.9,
+      "volume_usd": 762.6,
+      "open_interest": 241.1
     },
     {
       "instrument_name": "BTC-4DEC26-76000-P",
@@ -1358,22 +1508,28 @@
       "open_interest": 0.0
     },
     {
+      "instrument_name": "BTC-18DEC26-53000-P",
+      "volume": 36.6,
+      "volume_usd": 104831.89,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-24SEP27-150000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.8,
+      "volume_usd": 218.54,
       "open_interest": 924.9
     },
     {
       "instrument_name": "BTC-11DEC26-63000-C",
-      "volume": 94.2,
-      "volume_usd": 91711.07,
-      "open_interest": 476.3
+      "volume": 693.1,
+      "volume_usd": 142680.71,
+      "open_interest": 489.2
     },
     {
-      "instrument_name": "BTC-3DEC26-59500-P",
-      "volume": 135.6,
-      "volume_usd": 65387.55,
-      "open_interest": 138.5
+      "instrument_name": "BTC-6DEC26-40000-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-130000-C",
@@ -1383,50 +1539,50 @@
     },
     {
       "instrument_name": "BTC-18DEC26-56000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 80.8,
+      "volume_usd": 173998.28,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-24SEP27-95000-C",
-      "volume": 0.3,
-      "volume_usd": 597.46,
+      "volume": 0.7,
+      "volume_usd": 1059.61,
       "open_interest": 70.3
     },
     {
       "instrument_name": "BTC-26MAR27-92000-C",
-      "volume": 40.0,
-      "volume_usd": 13507.7,
-      "open_interest": 372.8
-    },
-    {
-      "instrument_name": "BTC-3DEC26-67000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 66.1,
+      "volume_usd": 19874.38,
+      "open_interest": 332.6
     },
     {
       "instrument_name": "BTC-18DEC26-55000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 21.2,
+      "volume_usd": 54568.91,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-6DEC26-52000-C",
+      "volume": 27.6,
+      "volume_usd": 59868.61,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25JUN27-58000-P",
-      "volume": 5.3,
-      "volume_usd": 32834.13,
-      "open_interest": 133.3
+      "volume": 10.2,
+      "volume_usd": 68907.6,
+      "open_interest": 126.0
     },
     {
       "instrument_name": "BTC-29JAN27-56000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 88.1,
+      "volume_usd": 402224.58,
       "open_interest": 2.5
     },
     {
       "instrument_name": "BTC-24SEP27-112000-C",
-      "volume": 20.1,
-      "volume_usd": 20064.31,
+      "volume": 9.1,
+      "volume_usd": 8698.89,
       "open_interest": 26.2
     },
     {
@@ -1437,51 +1593,57 @@
     },
     {
       "instrument_name": "BTC-4DEC26-61500-C",
-      "volume": 139.1,
-      "volume_usd": 67440.69,
-      "open_interest": 127.3
+      "volume": 36.7,
+      "volume_usd": 3006.15,
+      "open_interest": 151.8
+    },
+    {
+      "instrument_name": "BTC-7DEC26-40000-P",
+      "volume": 219.8,
+      "volume_usd": 33819.35,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26FEB27-50000-P",
-      "volume": 76.2,
-      "volume_usd": 126453.72,
-      "open_interest": 87.5
+      "volume": 109.3,
+      "volume_usd": 354942.2,
+      "open_interest": 121.6
     },
     {
       "instrument_name": "BTC-25JUN27-74000-C",
-      "volume": 1.0,
-      "volume_usd": 4022.17,
-      "open_interest": 56.3
+      "volume": 5.6,
+      "volume_usd": 13428.49,
+      "open_interest": 61.3
     },
     {
       "instrument_name": "BTC-25JUN27-68000-C",
-      "volume": 0.1,
-      "volume_usd": 577.17,
+      "volume": 11.0,
+      "volume_usd": 37899.34,
       "open_interest": 38.3
     },
     {
       "instrument_name": "BTC-29JAN27-86000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 10.1
+      "volume": 14.1,
+      "volume_usd": 369005.85,
+      "open_interest": 24.2
     },
     {
       "instrument_name": "BTC-5DEC26-58500-P",
-      "volume": 2.2,
-      "volume_usd": 1154.97,
-      "open_interest": 1.7
+      "volume": 82.9,
+      "volume_usd": 90716.57,
+      "open_interest": 57.7
     },
     {
       "instrument_name": "BTC-5DEC26-55000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 41.7,
+      "volume_usd": 42454.78,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26MAR27-65000-P",
-      "volume": 1.4,
-      "volume_usd": 11167.56,
-      "open_interest": 1170.6
+      "volume": 9.3,
+      "volume_usd": 80786.07,
+      "open_interest": 1179.9
     },
     {
       "instrument_name": "BTC-6DEC26-61000-P",
@@ -1491,9 +1653,15 @@
     },
     {
       "instrument_name": "BTC-18DEC26-63000-C",
-      "volume": 14.9,
-      "volume_usd": 23748.7,
-      "open_interest": 104.1
+      "volume": 37.2,
+      "volume_usd": 21520.56,
+      "open_interest": 107.3
+    },
+    {
+      "instrument_name": "BTC-7DEC26-40000-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-210000-C",
@@ -1503,14 +1671,14 @@
     },
     {
       "instrument_name": "BTC-25DEC26-92000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 1236.1
+      "volume": 22.9,
+      "volume_usd": 346.03,
+      "open_interest": 1236.0
     },
     {
       "instrument_name": "BTC-24SEP27-66000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 2.3,
+      "volume_usd": 37204.33,
       "open_interest": 11.0
     },
     {
@@ -1521,15 +1689,15 @@
     },
     {
       "instrument_name": "BTC-29JAN27-85000-C",
-      "volume": 4.0,
-      "volume_usd": 636.62,
+      "volume": 5.1,
+      "volume_usd": 526.37,
       "open_interest": 256.3
     },
     {
-      "instrument_name": "BTC-3DEC26-56000-P",
-      "volume": 40.5,
-      "volume_usd": 1735.61,
-      "open_interest": 30.8
+      "instrument_name": "BTC-26MAR27-90000-C",
+      "volume": 212.5,
+      "volume_usd": 75006.06,
+      "open_interest": 1304.6
     },
     {
       "instrument_name": "BTC-25JUN27-112000-P",
@@ -1538,21 +1706,21 @@
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-26MAR27-90000-C",
-      "volume": 23.5,
-      "volume_usd": 10013.19,
-      "open_interest": 1105.2
-    },
-    {
       "instrument_name": "BTC-26FEB27-44000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
+      "instrument_name": "BTC-7DEC26-48000-P",
+      "volume": 51.3,
+      "volume_usd": 37467.77,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-25DEC26-86000-C",
-      "volume": 14.7,
-      "volume_usd": 296.46,
+      "volume": 62.1,
+      "volume_usd": 1340.27,
       "open_interest": 3443.9
     },
     {
@@ -1563,8 +1731,8 @@
     },
     {
       "instrument_name": "BTC-24SEP27-96000-C",
-      "volume": 0.1,
-      "volume_usd": 197.42,
+      "volume": 10.5,
+      "volume_usd": 14668.59,
       "open_interest": 28.5
     },
     {
@@ -1593,21 +1761,21 @@
     },
     {
       "instrument_name": "BTC-29JAN27-89000-C",
+      "volume": 19.5,
+      "volume_usd": 1356.9,
+      "open_interest": 293.8
+    },
+    {
+      "instrument_name": "BTC-7DEC26-55500-P",
       "volume": 0.0,
       "volume_usd": 0.0,
-      "open_interest": 294.2
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-74000-C",
-      "volume": 3.6,
-      "volume_usd": 487.26,
-      "open_interest": 997.1
-    },
-    {
-      "instrument_name": "BTC-3DEC26-55000-P",
-      "volume": 61.9,
-      "volume_usd": 1919.45,
-      "open_interest": 180.4
+      "volume": 18.1,
+      "volume_usd": 1274.87,
+      "open_interest": 996.6
     },
     {
       "instrument_name": "BTC-29JAN27-90000-P",
@@ -1617,8 +1785,8 @@
     },
     {
       "instrument_name": "BTC-25DEC26-54000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 174.8,
+      "volume_usd": 527496.74,
       "open_interest": 35.4
     },
     {
@@ -1628,16 +1796,28 @@
       "open_interest": 591.4
     },
     {
-      "instrument_name": "BTC-29JAN27-110000-C",
+      "instrument_name": "BTC-26FEB27-47000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-29JAN27-110000-C",
+      "volume": 1.5,
+      "volume_usd": 27.73,
       "open_interest": 77.8
     },
     {
+      "instrument_name": "BTC-11DEC26-53000-P",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-29JAN27-45000-P",
-      "volume": 2.8,
-      "volume_usd": 1902.72,
-      "open_interest": 1346.0
+      "volume": 483.2,
+      "volume_usd": 710022.96,
+      "open_interest": 1344.1
     },
     {
       "instrument_name": "BTC-24SEP27-135000-P",
@@ -1653,33 +1833,33 @@
     },
     {
       "instrument_name": "BTC-25JUN27-72000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 13.6,
+      "volume_usd": 288121.36,
       "open_interest": 80.2
     },
     {
       "instrument_name": "BTC-25DEC26-45000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 3.0,
+      "volume_usd": 25437.75,
       "open_interest": 67.9
     },
     {
       "instrument_name": "BTC-25JUN27-70000-C",
-      "volume": 0.5,
-      "volume_usd": 2460.31,
-      "open_interest": 850.2
+      "volume": 20.5,
+      "volume_usd": 76133.41,
+      "open_interest": 745.4
     },
     {
       "instrument_name": "BTC-18DEC26-60000-C",
-      "volume": 307.0,
-      "volume_usd": 692998.21,
-      "open_interest": 422.6
+      "volume": 1319.2,
+      "volume_usd": 1010699.08,
+      "open_interest": 584.1
     },
     {
       "instrument_name": "BTC-25DEC26-68000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 1258.6
+      "volume": 3.2,
+      "volume_usd": 44426.06,
+      "open_interest": 1258.4
     },
     {
       "instrument_name": "BTC-4DEC26-85000-C",
@@ -1688,10 +1868,10 @@
       "open_interest": 314.7
     },
     {
-      "instrument_name": "BTC-26MAR27-98000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 1.6
+      "instrument_name": "BTC-7DEC26-49000-P",
+      "volume": 108.5,
+      "volume_usd": 88762.74,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-115000-P",
@@ -1700,9 +1880,15 @@
       "open_interest": 5.0
     },
     {
-      "instrument_name": "BTC-29JAN27-52000-C",
+      "instrument_name": "BTC-26MAR27-98000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
+      "open_interest": 1.6
+    },
+    {
+      "instrument_name": "BTC-29JAN27-52000-C",
+      "volume": 28.6,
+      "volume_usd": 155080.34,
       "open_interest": 0.0
     },
     {
@@ -1713,8 +1899,8 @@
     },
     {
       "instrument_name": "BTC-25JUN27-78000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.1,
+      "volume_usd": 2597.53,
       "open_interest": 253.9
     },
     {
@@ -1724,16 +1910,16 @@
       "open_interest": 131.5
     },
     {
-      "instrument_name": "BTC-25DEC26-102000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 9.5
+      "instrument_name": "BTC-4DEC26-67000-P",
+      "volume": 0.1,
+      "volume_usd": 757.9,
+      "open_interest": 37.8
     },
     {
-      "instrument_name": "BTC-4DEC26-67000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 37.9
+      "instrument_name": "BTC-25DEC26-102000-P",
+      "volume": 1.6,
+      "volume_usd": 80678.54,
+      "open_interest": 9.5
     },
     {
       "instrument_name": "BTC-4DEC26-85000-P",
@@ -1743,20 +1929,20 @@
     },
     {
       "instrument_name": "BTC-29JAN27-83000-C",
-      "volume": 1.0,
-      "volume_usd": 202.12,
-      "open_interest": 88.1
+      "volume": 7.7,
+      "volume_usd": 927.12,
+      "open_interest": 87.5
     },
     {
       "instrument_name": "BTC-25JUN27-120000-C",
-      "volume": 10.2,
-      "volume_usd": 3079.25,
+      "volume": 3.4,
+      "volume_usd": 1005.71,
       "open_interest": 355.3
     },
     {
       "instrument_name": "BTC-25DEC26-73000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.2,
+      "volume_usd": 4083.87,
       "open_interest": 256.5
     },
     {
@@ -1767,15 +1953,15 @@
     },
     {
       "instrument_name": "BTC-18DEC26-57000-P",
-      "volume": 11.0,
-      "volume_usd": 13366.27,
-      "open_interest": 182.7
+      "volume": 42.8,
+      "volume_usd": 203445.2,
+      "open_interest": 187.1
     },
     {
       "instrument_name": "BTC-26FEB27-51000-P",
-      "volume": 0.2,
-      "volume_usd": 388.12,
-      "open_interest": 3.2
+      "volume": 54.4,
+      "volume_usd": 220287.65,
+      "open_interest": 8.5
     },
     {
       "instrument_name": "BTC-25JUN27-106000-P",
@@ -1784,16 +1970,10 @@
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-3DEC26-62000-C",
-      "volume": 81.2,
-      "volume_usd": 18242.28,
-      "open_interest": 30.9
-    },
-    {
       "instrument_name": "BTC-4DEC26-62000-C",
-      "volume": 480.1,
-      "volume_usd": 193256.73,
-      "open_interest": 971.9
+      "volume": 141.0,
+      "volume_usd": 5489.26,
+      "open_interest": 936.9
     },
     {
       "instrument_name": "BTC-26MAR27-170000-P",
@@ -1803,68 +1983,62 @@
     },
     {
       "instrument_name": "BTC-24SEP27-84000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 12.9,
+      "volume_usd": 417349.16,
       "open_interest": 526.7
     },
     {
       "instrument_name": "BTC-6DEC26-62000-C",
-      "volume": 0.1,
-      "volume_usd": 26.78,
-      "open_interest": 0.0
+      "volume": 152.7,
+      "volume_usd": 7951.36,
+      "open_interest": 0.8
     },
     {
       "instrument_name": "BTC-6DEC26-64000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.4,
+      "volume_usd": 4240.35,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-18DEC26-64000-C",
-      "volume": 0.1,
-      "volume_usd": 115.56,
-      "open_interest": 85.9
+      "volume": 533.1,
+      "volume_usd": 154323.39,
+      "open_interest": 86.0
     },
     {
       "instrument_name": "BTC-26FEB27-63000-P",
-      "volume": 2.6,
-      "volume_usd": 16735.42,
-      "open_interest": 0.0
+      "volume": 6.1,
+      "volume_usd": 42047.12,
+      "open_interest": 8.6
     },
     {
       "instrument_name": "BTC-24SEP27-86000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.6,
+      "volume_usd": 19395.75,
       "open_interest": 10.9
     },
     {
       "instrument_name": "BTC-29JAN27-58000-C",
-      "volume": 1.3,
-      "volume_usd": 7704.71,
-      "open_interest": 55.7
+      "volume": 43.2,
+      "volume_usd": 168066.07,
+      "open_interest": 65.6
     },
     {
       "instrument_name": "BTC-11DEC26-67000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 1.7
+      "volume": 0.1,
+      "volume_usd": 758.05,
+      "open_interest": 1.8
     },
     {
       "instrument_name": "BTC-24SEP27-76000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.0,
+      "volume_usd": 25256.7,
       "open_interest": 82.8
     },
     {
-      "instrument_name": "BTC-3DEC26-61500-C",
-      "volume": 62.0,
-      "volume_usd": 11445.96,
-      "open_interest": 61.8
-    },
-    {
       "instrument_name": "BTC-24SEP27-68000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.9,
+      "volume_usd": 4523.71,
       "open_interest": 71.2
     },
     {
@@ -1875,21 +2049,15 @@
     },
     {
       "instrument_name": "BTC-5DEC26-54000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 43.8,
+      "volume_usd": 63957.97,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-29JAN27-55000-P",
-      "volume": 4.7,
-      "volume_usd": 10062.99,
-      "open_interest": 347.2
-    },
-    {
-      "instrument_name": "BTC-3DEC26-53000-P",
-      "volume": 67.3,
-      "volume_usd": 793.77,
-      "open_interest": 213.6
+      "volume": 62.2,
+      "volume_usd": 260349.75,
+      "open_interest": 349.7
     },
     {
       "instrument_name": "BTC-24SEP27-35000-C",
@@ -1898,46 +2066,70 @@
       "open_interest": 41.2
     },
     {
-      "instrument_name": "BTC-5DEC26-63000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "instrument_name": "BTC-18DEC26-52000-C",
+      "volume": 6.1,
+      "volume_usd": 18453.56,
       "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-5DEC26-63000-P",
+      "volume": 0.4,
+      "volume_usd": 1584.6,
+      "open_interest": 0.4
     },
     {
       "instrument_name": "BTC-26MAR27-54000-P",
-      "volume": 1.4,
-      "volume_usd": 4393.49,
-      "open_interest": 178.0
+      "volume": 124.0,
+      "volume_usd": 816377.59,
+      "open_interest": 178.5
     },
     {
       "instrument_name": "BTC-6DEC26-60000-P",
+      "volume": 10.4,
+      "volume_usd": 12002.13,
+      "open_interest": 10.4
+    },
+    {
+      "instrument_name": "BTC-26FEB27-60000-C",
+      "volume": 228.7,
+      "volume_usd": 649368.6,
+      "open_interest": 78.9
+    },
+    {
+      "instrument_name": "BTC-5DEC26-52000-C",
+      "volume": 25.1,
+      "volume_usd": 48679.06,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-7DEC26-57000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-26FEB27-60000-C",
-      "volume": 1.0,
-      "volume_usd": 5691.19,
-      "open_interest": 76.7
-    },
-    {
       "instrument_name": "BTC-29JAN27-60000-C",
-      "volume": 101.0,
-      "volume_usd": 497583.45,
-      "open_interest": 373.6
+      "volume": 233.9,
+      "volume_usd": 786406.93,
+      "open_interest": 484.1
     },
     {
       "instrument_name": "BTC-29JAN27-80000-C",
-      "volume": 127.0,
-      "volume_usd": 34275.19,
-      "open_interest": 677.4
+      "volume": 106.3,
+      "volume_usd": 16608.76,
+      "open_interest": 665.8
     },
     {
       "instrument_name": "BTC-11DEC26-62000-C",
-      "volume": 76.5,
-      "volume_usd": 111166.91,
-      "open_interest": 1132.2
+      "volume": 299.9,
+      "volume_usd": 97347.52,
+      "open_interest": 1122.4
+    },
+    {
+      "instrument_name": "BTC-26FEB27-48000-C",
+      "volume": 8.8,
+      "volume_usd": 76752.49,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-24SEP27-108000-P",
@@ -1946,16 +2138,10 @@
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-26FEB27-48000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
-    },
-    {
       "instrument_name": "BTC-26MAR27-60000-P",
-      "volume": 117.0,
-      "volume_usd": 636192.87,
-      "open_interest": 1942.5
+      "volume": 104.9,
+      "volume_usd": 758437.8,
+      "open_interest": 1886.1
     },
     {
       "instrument_name": "BTC-4DEC26-77000-P",
@@ -1965,20 +2151,20 @@
     },
     {
       "instrument_name": "BTC-29JAN27-81000-C",
-      "volume": 0.5,
-      "volume_usd": 101.39,
-      "open_interest": 257.5
+      "volume": 21.1,
+      "volume_usd": 2736.42,
+      "open_interest": 257.4
     },
     {
       "instrument_name": "BTC-25DEC26-65000-C",
-      "volume": 133.4,
-      "volume_usd": 109891.66,
-      "open_interest": 1923.7
+      "volume": 1218.9,
+      "volume_usd": 457263.45,
+      "open_interest": 1977.6
     },
     {
       "instrument_name": "BTC-29JAN27-120000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.4,
+      "volume_usd": 7.3,
       "open_interest": 87.1
     },
     {
@@ -1989,8 +2175,8 @@
     },
     {
       "instrument_name": "BTC-5DEC26-61500-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.2,
+      "volume_usd": 1612.92,
       "open_interest": 0.0
     },
     {
@@ -2001,9 +2187,9 @@
     },
     {
       "instrument_name": "BTC-26FEB27-59000-C",
-      "volume": 13.6,
-      "volume_usd": 78518.84,
-      "open_interest": 38.5
+      "volume": 12.1,
+      "volume_usd": 36921.2,
+      "open_interest": 52.1
     },
     {
       "instrument_name": "BTC-26FEB27-74000-P",
@@ -2013,8 +2199,8 @@
     },
     {
       "instrument_name": "BTC-24SEP27-86000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 6.6,
+      "volume_usd": 14130.88,
       "open_interest": 50.6
     },
     {
@@ -2025,15 +2211,15 @@
     },
     {
       "instrument_name": "BTC-6DEC26-58000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 13.2,
+      "volume_usd": 6582.29,
+      "open_interest": 4.2
     },
     {
       "instrument_name": "BTC-6DEC26-62500-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 15.3,
+      "volume_usd": 628.49,
+      "open_interest": 0.1
     },
     {
       "instrument_name": "BTC-25DEC26-230000-P",
@@ -2043,21 +2229,21 @@
     },
     {
       "instrument_name": "BTC-26MAR27-150000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 53.9,
+      "volume_usd": 3349.94,
       "open_interest": 1983.4
     },
     {
       "instrument_name": "BTC-29JAN27-94000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 2.3,
+      "volume_usd": 78.82,
       "open_interest": 80.6
     },
     {
       "instrument_name": "BTC-25DEC26-45000-P",
-      "volume": 42.6,
-      "volume_usd": 9492.34,
-      "open_interest": 3380.7
+      "volume": 1938.8,
+      "volume_usd": 1954063.91,
+      "open_interest": 3420.8
     },
     {
       "instrument_name": "BTC-4DEC26-80000-P",
@@ -2067,39 +2253,39 @@
     },
     {
       "instrument_name": "BTC-11DEC26-59000-P",
-      "volume": 177.9,
-      "volume_usd": 238644.91,
-      "open_interest": 590.4
+      "volume": 92.5,
+      "volume_usd": 305362.4,
+      "open_interest": 517.0
     },
     {
       "instrument_name": "BTC-25JUN27-125000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.1,
+      "volume_usd": 341.35,
       "open_interest": 670.3
     },
     {
       "instrument_name": "BTC-25DEC26-61000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 8.4,
+      "volume_usd": 35461.25,
+      "open_interest": 7.8
     },
     {
       "instrument_name": "BTC-25JUN27-60000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 1036.2
+      "volume": 182.0,
+      "volume_usd": 1302982.27,
+      "open_interest": 1036.4
     },
     {
-      "instrument_name": "BTC-3DEC26-64000-C",
-      "volume": 74.7,
-      "volume_usd": 4722.68,
-      "open_interest": 209.2
-    },
-    {
-      "instrument_name": "BTC-5DEC26-57500-P",
+      "instrument_name": "BTC-24SEP27-75000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-5DEC26-57500-P",
+      "volume": 47.5,
+      "volume_usd": 47131.89,
+      "open_interest": 32.4
     },
     {
       "instrument_name": "BTC-24SEP27-190000-C",
@@ -2108,40 +2294,46 @@
       "open_interest": 349.9
     },
     {
+      "instrument_name": "BTC-7DEC26-55500-C",
+      "volume": 55.9,
+      "volume_usd": 73852.8,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-29JAN27-96000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.4,
+      "volume_usd": 11.19,
       "open_interest": 279.3
     },
     {
       "instrument_name": "BTC-4DEC26-70000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.6,
+      "volume_usd": 6345.52,
       "open_interest": 17.4
     },
     {
       "instrument_name": "BTC-25JUN27-115000-C",
-      "volume": 0.3,
-      "volume_usd": 108.61,
+      "volume": 20.0,
+      "volume_usd": 8253.28,
       "open_interest": 177.0
     },
     {
       "instrument_name": "BTC-26MAR27-106000-C",
-      "volume": 1.1,
-      "volume_usd": 148.14,
+      "volume": 0.3,
+      "volume_usd": 32.76,
       "open_interest": 112.6
     },
     {
       "instrument_name": "BTC-24SEP27-56000-P",
-      "volume": 0.2,
-      "volume_usd": 1299.15,
+      "volume": 17.4,
+      "volume_usd": 163756.82,
       "open_interest": 11.0
     },
     {
       "instrument_name": "BTC-26MAR27-98000-C",
-      "volume": 1.3,
-      "volume_usd": 271.27,
-      "open_interest": 198.1
+      "volume": 2.5,
+      "volume_usd": 530.27,
+      "open_interest": 197.1
     },
     {
       "instrument_name": "BTC-25JUN27-116000-P",
@@ -2157,87 +2349,81 @@
     },
     {
       "instrument_name": "BTC-25DEC26-72000-P",
-      "volume": 2.1,
-      "volume_usd": 26220.61,
-      "open_interest": 2069.8
+      "volume": 1.9,
+      "volume_usd": 33942.08,
+      "open_interest": 2071.8
     },
     {
       "instrument_name": "BTC-26MAR27-56000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 205.1,
+      "volume_usd": 1101207.05,
       "open_interest": 25.4
     },
     {
       "instrument_name": "BTC-24SEP27-30000-P",
-      "volume": 0.1,
-      "volume_usd": 110.35,
+      "volume": 187.2,
+      "volume_usd": 335629.55,
       "open_interest": 117.1
     },
     {
       "instrument_name": "BTC-24SEP27-72000-C",
-      "volume": 0.2,
-      "volume_usd": 1276.15,
+      "volume": 2.0,
+      "volume_usd": 8543.78,
       "open_interest": 52.4
     },
     {
       "instrument_name": "BTC-4DEC26-57500-P",
-      "volume": 29.9,
-      "volume_usd": 6842.72,
-      "open_interest": 43.5
+      "volume": 426.8,
+      "volume_usd": 170093.73,
+      "open_interest": 200.5
     },
     {
       "instrument_name": "BTC-25JUN27-55000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 21.3,
+      "volume_usd": 162164.21,
       "open_interest": 78.4
     },
     {
       "instrument_name": "BTC-18DEC26-50000-P",
-      "volume": 70.7,
-      "volume_usd": 20162.63,
-      "open_interest": 360.7
+      "volume": 974.9,
+      "volume_usd": 1526240.09,
+      "open_interest": 595.0
+    },
+    {
+      "instrument_name": "BTC-7DEC26-54000-P",
+      "volume": 118.1,
+      "volume_usd": 169245.67,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-4DEC26-58500-P",
-      "volume": 3.5,
-      "volume_usd": 1521.55,
-      "open_interest": 11.9
+      "volume": 235.3,
+      "volume_usd": 197718.72,
+      "open_interest": 144.9
     },
     {
       "instrument_name": "BTC-24SEP27-62000-C",
-      "volume": 12.6,
-      "volume_usd": 124883.12,
-      "open_interest": 56.6
-    },
-    {
-      "instrument_name": "BTC-3DEC26-52000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 2.9,
+      "volume_usd": 18942.54,
+      "open_interest": 63.0
     },
     {
       "instrument_name": "BTC-6DEC26-57000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 21.8,
+      "volume_usd": 16311.12,
       "open_interest": 0.0
-    },
-    {
-      "instrument_name": "BTC-26FEB27-56000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 4.8
     },
     {
       "instrument_name": "BTC-26FEB27-74000-C",
-      "volume": 93.4,
-      "volume_usd": 112005.49,
-      "open_interest": 93.3
+      "volume": 40.5,
+      "volume_usd": 39576.95,
+      "open_interest": 189.7
     },
     {
-      "instrument_name": "BTC-3DEC26-62500-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "instrument_name": "BTC-26FEB27-56000-P",
+      "volume": 21.0,
+      "volume_usd": 111721.85,
+      "open_interest": 9.6
     },
     {
       "instrument_name": "BTC-11DEC26-70000-P",
@@ -2247,9 +2433,15 @@
     },
     {
       "instrument_name": "BTC-25DEC26-56000-C",
-      "volume": 1.0,
-      "volume_usd": 5109.32,
-      "open_interest": 51.0
+      "volume": 119.5,
+      "volume_usd": 309335.02,
+      "open_interest": 53.4
+    },
+    {
+      "instrument_name": "BTC-26FEB27-49000-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-24SEP27-170000-P",
@@ -2258,45 +2450,57 @@
       "open_interest": 4.3
     },
     {
+      "instrument_name": "BTC-6DEC26-45000-P",
+      "volume": 125.4,
+      "volume_usd": 70495.22,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-29JAN27-48000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.4,
+      "volume_usd": 3156.98,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26MAR27-86000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.6,
+      "volume_usd": 20194.84,
       "open_interest": 46.2
     },
     {
       "instrument_name": "BTC-26MAR27-40000-P",
-      "volume": 94.2,
-      "volume_usd": 80437.01,
-      "open_interest": 2697.4
+      "volume": 402.1,
+      "volume_usd": 730044.84,
+      "open_interest": 2784.3
+    },
+    {
+      "instrument_name": "BTC-26FEB27-49000-P",
+      "volume": 11.7,
+      "volume_usd": 44822.67,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-24SEP27-64000-P",
-      "volume": 0.1,
-      "volume_usd": 994.01,
+      "volume": 0.0,
+      "volume_usd": 0.0,
       "open_interest": 18.2
     },
     {
       "instrument_name": "BTC-26MAR27-120000-C",
-      "volume": 0.2,
-      "volume_usd": 12.62,
+      "volume": 1.3,
+      "volume_usd": 88.33,
       "open_interest": 784.6
     },
     {
       "instrument_name": "BTC-29JAN27-70000-C",
-      "volume": 66.6,
-      "volume_usd": 85481.83,
-      "open_interest": 1317.3
+      "volume": 216.1,
+      "volume_usd": 156764.3,
+      "open_interest": 1313.3
     },
     {
       "instrument_name": "BTC-25JUN27-140000-C",
-      "volume": 0.2,
-      "volume_usd": 29.16,
+      "volume": 1.6,
+      "volume_usd": 347.33,
       "open_interest": 389.6
     },
     {
@@ -2307,9 +2511,15 @@
     },
     {
       "instrument_name": "BTC-24SEP27-30000-C",
-      "volume": 7.3,
-      "volume_usd": 240692.81,
+      "volume": 0.0,
+      "volume_usd": 0.0,
       "open_interest": 7.4
+    },
+    {
+      "instrument_name": "BTC-7DEC26-60000-C",
+      "volume": 25.9,
+      "volume_usd": 4118.68,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-29JAN27-95000-P",
@@ -2319,44 +2529,44 @@
     },
     {
       "instrument_name": "BTC-24SEP27-48000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 9.6,
+      "volume_usd": 124065.62,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26MAR27-56000-P",
-      "volume": 18.0,
-      "volume_usd": 70715.19,
-      "open_interest": 288.1
+      "volume": 18.8,
+      "volume_usd": 107275.72,
+      "open_interest": 284.1
     },
     {
       "instrument_name": "BTC-26FEB27-62000-P",
-      "volume": 5.3,
-      "volume_usd": 30284.34,
-      "open_interest": 105.2
+      "volume": 3.0,
+      "volume_usd": 21878.54,
+      "open_interest": 106.8
     },
     {
       "instrument_name": "BTC-25JUN27-56000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.1,
+      "volume_usd": 8138.45,
       "open_interest": 14.9
     },
     {
       "instrument_name": "BTC-29JAN27-52000-P",
-      "volume": 21.3,
-      "volume_usd": 32488.73,
-      "open_interest": 386.0
+      "volume": 856.7,
+      "volume_usd": 2982804.12,
+      "open_interest": 685.4
     },
     {
       "instrument_name": "BTC-4DEC26-50000-P",
-      "volume": 64.8,
-      "volume_usd": 1105.94,
-      "open_interest": 883.3
+      "volume": 1634.3,
+      "volume_usd": 851949.67,
+      "open_interest": 874.8
     },
     {
       "instrument_name": "BTC-25JUN27-94000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.0,
+      "volume_usd": 756.74,
       "open_interest": 97.8
     },
     {
@@ -2367,14 +2577,14 @@
     },
     {
       "instrument_name": "BTC-4DEC26-66000-P",
-      "volume": 11.0,
-      "volume_usd": 59356.57,
-      "open_interest": 72.3
+      "volume": 501.0,
+      "volume_usd": 3145725.05,
+      "open_interest": 572.1
     },
     {
       "instrument_name": "BTC-24SEP27-200000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 11.2,
+      "volume_usd": 2100.37,
       "open_interest": 331.3
     },
     {
@@ -2385,32 +2595,38 @@
     },
     {
       "instrument_name": "BTC-26FEB27-55000-P",
-      "volume": 0.2,
-      "volume_usd": 578.14,
+      "volume": 121.2,
+      "volume_usd": 809576.94,
       "open_interest": 14.9
     },
     {
       "instrument_name": "BTC-5DEC26-59500-C",
-      "volume": 5.2,
-      "volume_usd": 6485.22,
-      "open_interest": 4.0
+      "volume": 59.8,
+      "volume_usd": 25165.27,
+      "open_interest": 26.4
+    },
+    {
+      "instrument_name": "BTC-6DEC26-54500-C",
+      "volume": 3.0,
+      "volume_usd": 2551.41,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-5DEC26-62500-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.4,
+      "volume_usd": 3623.36,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-50000-C",
-      "volume": 125.0,
-      "volume_usd": 1266509.96,
-      "open_interest": 260.1
+      "volume": 21.9,
+      "volume_usd": 97047.85,
+      "open_interest": 278.9
     },
     {
       "instrument_name": "BTC-24SEP27-74000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.8,
+      "volume_usd": 3228.01,
       "open_interest": 100.5
     },
     {
@@ -2421,14 +2637,14 @@
     },
     {
       "instrument_name": "BTC-5DEC26-58000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 166.3,
+      "volume_usd": 121934.47,
+      "open_interest": 15.5
     },
     {
       "instrument_name": "BTC-25JUN27-84000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.0,
+      "volume_usd": 1342.07,
       "open_interest": 694.3
     },
     {
@@ -2439,39 +2655,45 @@
     },
     {
       "instrument_name": "BTC-24SEP27-104000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 51.0
+      "volume": 13.3,
+      "volume_usd": 13243.65,
+      "open_interest": 51.1
     },
     {
-      "instrument_name": "BTC-26FEB27-48000-P",
-      "volume": 0.2,
-      "volume_usd": 258.87,
-      "open_interest": 22.1
-    },
-    {
-      "instrument_name": "BTC-11DEC26-55000-P",
-      "volume": 427.4,
-      "volume_usd": 205358.19,
-      "open_interest": 724.8
-    },
-    {
-      "instrument_name": "BTC-26FEB27-61000-P",
-      "volume": 9.6,
-      "volume_usd": 51508.24,
-      "open_interest": 0.6
-    },
-    {
-      "instrument_name": "BTC-6DEC26-56000-P",
-      "volume": 1.1,
-      "volume_usd": 237.21,
+      "instrument_name": "BTC-7DEC26-56000-C",
+      "volume": 55.8,
+      "volume_usd": 51796.07,
       "open_interest": 0.0
     },
     {
+      "instrument_name": "BTC-26FEB27-48000-P",
+      "volume": 333.1,
+      "volume_usd": 1368260.23,
+      "open_interest": 31.6
+    },
+    {
+      "instrument_name": "BTC-11DEC26-55000-P",
+      "volume": 1008.8,
+      "volume_usd": 1643454.2,
+      "open_interest": 820.5
+    },
+    {
+      "instrument_name": "BTC-26FEB27-61000-P",
+      "volume": 2.2,
+      "volume_usd": 16509.44,
+      "open_interest": 10.2
+    },
+    {
+      "instrument_name": "BTC-6DEC26-56000-P",
+      "volume": 70.9,
+      "volume_usd": 71029.49,
+      "open_interest": 37.3
+    },
+    {
       "instrument_name": "BTC-11DEC26-61000-C",
-      "volume": 293.2,
-      "volume_usd": 377913.46,
-      "open_interest": 465.1
+      "volume": 205.7,
+      "volume_usd": 96847.19,
+      "open_interest": 561.5
     },
     {
       "instrument_name": "BTC-25JUN27-88000-P",
@@ -2487,9 +2709,15 @@
     },
     {
       "instrument_name": "BTC-29JAN27-74000-P",
-      "volume": 7.9,
-      "volume_usd": 102974.1,
+      "volume": 0.0,
+      "volume_usd": 0.0,
       "open_interest": 44.9
+    },
+    {
+      "instrument_name": "BTC-7DEC26-52000-P",
+      "volume": 164.5,
+      "volume_usd": 232295.71,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26MAR27-82000-P",
@@ -2498,10 +2726,16 @@
       "open_interest": 176.2
     },
     {
+      "instrument_name": "BTC-6DEC26-55500-P",
+      "volume": 6.5,
+      "volume_usd": 15901.96,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-25DEC26-64000-C",
-      "volume": 27.2,
-      "volume_usd": 33671.51,
-      "open_interest": 1335.1
+      "volume": 150.3,
+      "volume_usd": 88842.15,
+      "open_interest": 1341.3
     },
     {
       "instrument_name": "BTC-26MAR27-95000-P",
@@ -2510,21 +2744,27 @@
       "open_interest": 10.3
     },
     {
+      "instrument_name": "BTC-7DEC26-56500-P",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-25DEC26-95000-C",
-      "volume": 7.3,
-      "volume_usd": 64.6,
+      "volume": 1.0,
+      "volume_usd": 5.92,
       "open_interest": 2320.2
     },
     {
       "instrument_name": "BTC-4DEC26-72000-C",
-      "volume": 2.1,
-      "volume_usd": 12.85,
+      "volume": 0.0,
+      "volume_usd": 0.0,
       "open_interest": 302.2
     },
     {
       "instrument_name": "BTC-26MAR27-75000-C",
-      "volume": 122.7,
-      "volume_usd": 218725.0,
+      "volume": 246.2,
+      "volume_usd": 216058.96,
       "open_interest": 519.2
     },
     {
@@ -2534,51 +2774,69 @@
       "open_interest": 0.0
     },
     {
+      "instrument_name": "BTC-24SEP27-75000-P",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-26FEB27-42000-P",
+      "volume": 257.1,
+      "volume_usd": 592503.75,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-29JAN27-71000-P",
-      "volume": 11.6,
-      "volume_usd": 121573.04,
+      "volume": 0.0,
+      "volume_usd": 0.0,
       "open_interest": 54.6
     },
     {
       "instrument_name": "BTC-24SEP27-72000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 14.3
+      "volume": 7.5,
+      "volume_usd": 128188.34,
+      "open_interest": 12.7
     },
     {
       "instrument_name": "BTC-25JUN27-105000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 754.5
+      "volume": 11.8,
+      "volume_usd": 6336.39,
+      "open_interest": 754.3
+    },
+    {
+      "instrument_name": "BTC-7DEC26-46000-P",
+      "volume": 25.6,
+      "volume_usd": 22535.03,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-86000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 163.8
+      "volume": 1.3,
+      "volume_usd": 38466.54,
+      "open_interest": 163.6
     },
     {
       "instrument_name": "BTC-24SEP27-110000-C",
-      "volume": 1.2,
-      "volume_usd": 1220.84,
+      "volume": 5.5,
+      "volume_usd": 4354.37,
       "open_interest": 228.4
     },
     {
       "instrument_name": "BTC-29JAN27-59000-C",
-      "volume": 9.0,
-      "volume_usd": 43227.15,
-      "open_interest": 93.4
+      "volume": 81.3,
+      "volume_usd": 281171.66,
+      "open_interest": 129.6
     },
     {
       "instrument_name": "BTC-29JAN27-53000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 86.3,
+      "volume_usd": 446441.89,
       "open_interest": 0.1
     },
     {
       "instrument_name": "BTC-24SEP27-50000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 676.4,
+      "volume_usd": 5184180.3,
       "open_interest": 1570.0
     },
     {
@@ -2589,26 +2847,32 @@
     },
     {
       "instrument_name": "BTC-5DEC26-68000-C",
-      "volume": 10.7,
-      "volume_usd": 207.1,
-      "open_interest": 3.6
+      "volume": 23.0,
+      "volume_usd": 268.25,
+      "open_interest": 32.7
     },
     {
       "instrument_name": "BTC-25DEC26-20000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.8,
+      "volume_usd": 25336.67,
       "open_interest": 6.6
     },
     {
+      "instrument_name": "BTC-5DEC26-45000-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-26MAR27-110000-C",
-      "volume": 2.1,
-      "volume_usd": 212.1,
-      "open_interest": 1763.6
+      "volume": 15.0,
+      "volume_usd": 1544.62,
+      "open_interest": 1767.7
     },
     {
       "instrument_name": "BTC-26MAR27-125000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 7.4,
+      "volume_usd": 725.2,
       "open_interest": 500.5
     },
     {
@@ -2631,50 +2895,56 @@
     },
     {
       "instrument_name": "BTC-26FEB27-44000-P",
-      "volume": 0.2,
-      "volume_usd": 181.25,
-      "open_interest": 105.4
+      "volume": 53.4,
+      "volume_usd": 91806.91,
+      "open_interest": 109.1
     },
     {
       "instrument_name": "BTC-25JUN27-64000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 1191.2
+      "volume": 8.8,
+      "volume_usd": 89484.15,
+      "open_interest": 1191.0
     },
     {
       "instrument_name": "BTC-4DEC26-78000-P",
-      "volume": 0.1,
-      "volume_usd": 1714.76,
+      "volume": 0.0,
+      "volume_usd": 0.0,
       "open_interest": 1.1
     },
     {
-      "instrument_name": "BTC-11DEC26-60000-C",
-      "volume": 106.8,
-      "volume_usd": 188149.5,
-      "open_interest": 431.9
+      "instrument_name": "BTC-7DEC26-50000-C",
+      "volume": 14.2,
+      "volume_usd": 40534.33,
+      "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-25JUN27-95000-C",
-      "volume": 4.6,
-      "volume_usd": 4755.83,
-      "open_interest": 284.7
+      "instrument_name": "BTC-11DEC26-60000-C",
+      "volume": 540.2,
+      "volume_usd": 263743.93,
+      "open_interest": 437.3
     },
     {
       "instrument_name": "BTC-25JUN27-65000-C",
-      "volume": 0.2,
-      "volume_usd": 1320.89,
-      "open_interest": 35.4
+      "volume": 46.5,
+      "volume_usd": 208464.29,
+      "open_interest": 35.6
+    },
+    {
+      "instrument_name": "BTC-25JUN27-95000-C",
+      "volume": 0.4,
+      "volume_usd": 329.68,
+      "open_interest": 284.9
     },
     {
       "instrument_name": "BTC-5DEC26-68000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.2,
+      "volume_usd": 2905.41,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-98000-C",
       "volume": 0.6,
-      "volume_usd": 10.74,
+      "volume_usd": 9.04,
       "open_interest": 1165.2
     },
     {
@@ -2690,21 +2960,27 @@
       "open_interest": 0.3
     },
     {
+      "instrument_name": "BTC-6DEC26-52500-P",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-26FEB27-65000-P",
-      "volume": 1.0,
-      "volume_usd": 6873.62,
-      "open_interest": 3.0
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 4.0
     },
     {
       "instrument_name": "BTC-29JAN27-75000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 2.2,
+      "volume_usd": 49318.8,
       "open_interest": 171.4
     },
     {
       "instrument_name": "BTC-25JUN27-74000-P",
-      "volume": 0.1,
-      "volume_usd": 1495.43,
+      "volume": 1.0,
+      "volume_usd": 23923.68,
       "open_interest": 27.7
     },
     {
@@ -2715,27 +2991,21 @@
     },
     {
       "instrument_name": "BTC-29JAN27-50000-P",
-      "volume": 591.4,
-      "volume_usd": 698905.97,
-      "open_interest": 1355.3
-    },
-    {
-      "instrument_name": "BTC-3DEC26-58500-P",
-      "volume": 30.3,
-      "volume_usd": 7096.54,
-      "open_interest": 39.9
+      "volume": 4118.2,
+      "volume_usd": 10309085.52,
+      "open_interest": 2357.1
     },
     {
       "instrument_name": "BTC-24SEP27-106000-C",
-      "volume": 11.1,
-      "volume_usd": 14024.31,
+      "volume": 3.0,
+      "volume_usd": 3083.0,
       "open_interest": 18.3
     },
     {
       "instrument_name": "BTC-4DEC26-56000-C",
-      "volume": 5.4,
-      "volume_usd": 22326.14,
-      "open_interest": 108.8
+      "volume": 210.5,
+      "volume_usd": 115395.06,
+      "open_interest": 108.1
     },
     {
       "instrument_name": "BTC-26MAR27-140000-P",
@@ -2745,9 +3015,9 @@
     },
     {
       "instrument_name": "BTC-25DEC26-80000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 3414.9
+      "volume": 43.6,
+      "volume_usd": 1182817.42,
+      "open_interest": 3414.7
     },
     {
       "instrument_name": "BTC-29JAN27-77000-P",
@@ -2757,39 +3027,39 @@
     },
     {
       "instrument_name": "BTC-25JUN27-116000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 3.2,
+      "volume_usd": 1160.94,
       "open_interest": 23.1
     },
     {
       "instrument_name": "BTC-26FEB27-46000-P",
-      "volume": 1.2,
-      "volume_usd": 1375.33,
-      "open_interest": 20.0
+      "volume": 396.4,
+      "volume_usd": 1025658.82,
+      "open_interest": 26.2
     },
     {
       "instrument_name": "BTC-26MAR27-70000-P",
-      "volume": 1.0,
-      "volume_usd": 11285.75,
+      "volume": 20.0,
+      "volume_usd": 307238.89,
       "open_interest": 814.4
     },
     {
       "instrument_name": "BTC-26FEB27-55000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 6.9,
+      "volume_usd": 37996.56,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25JUN27-86000-C",
-      "volume": 0.1,
-      "volume_usd": 195.97,
+      "volume": 14.7,
+      "volume_usd": 23441.03,
       "open_interest": 96.2
     },
     {
       "instrument_name": "BTC-5DEC26-53000-P",
-      "volume": 1.1,
-      "volume_usd": 61.67,
-      "open_interest": 0.1
+      "volume": 59.4,
+      "volume_usd": 71140.26,
+      "open_interest": 23.1
     },
     {
       "instrument_name": "BTC-4DEC26-76000-C",
@@ -2805,39 +3075,39 @@
     },
     {
       "instrument_name": "BTC-26MAR27-64000-C",
-      "volume": 146.5,
-      "volume_usd": 625417.55,
-      "open_interest": 466.5
+      "volume": 122.9,
+      "volume_usd": 314938.5,
+      "open_interest": 595.3
     },
     {
       "instrument_name": "BTC-25DEC26-82000-P",
+      "volume": 0.9,
+      "volume_usd": 26161.48,
+      "open_interest": 1389.8
+    },
+    {
+      "instrument_name": "BTC-26FEB27-75000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
-      "open_interest": 1389.9
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-11DEC26-61000-P",
-      "volume": 61.5,
-      "volume_usd": 129618.95,
-      "open_interest": 572.5
+      "volume": 13.6,
+      "volume_usd": 75930.84,
+      "open_interest": 575.5
     },
     {
       "instrument_name": "BTC-25DEC26-90000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.4,
+      "volume_usd": 12155.8,
       "open_interest": 655.7
     },
     {
       "instrument_name": "BTC-26MAR27-50000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 16.8,
+      "volume_usd": 156142.27,
       "open_interest": 22.8
-    },
-    {
-      "instrument_name": "BTC-29JAN27-106000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-29JAN27-45000-C",
@@ -2846,28 +3116,40 @@
       "open_interest": 0.0
     },
     {
+      "instrument_name": "BTC-29JAN27-106000-P",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-29JAN27-105000-C",
-      "volume": 0.2,
-      "volume_usd": 7.17,
-      "open_interest": 37.7
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 37.5
     },
     {
       "instrument_name": "BTC-29JAN27-100000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.2,
+      "volume_usd": 4.82,
       "open_interest": 471.4
     },
     {
+      "instrument_name": "BTC-7DEC26-54500-C",
+      "volume": 23.7,
+      "volume_usd": 28553.43,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-24SEP27-90000-C",
-      "volume": 1.1,
-      "volume_usd": 2635.22,
+      "volume": 16.1,
+      "volume_usd": 28112.36,
       "open_interest": 82.2
     },
     {
       "instrument_name": "BTC-24SEP27-130000-C",
-      "volume": 0.4,
-      "volume_usd": 190.77,
-      "open_interest": 262.7
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 262.8
     },
     {
       "instrument_name": "BTC-25JUN27-140000-P",
@@ -2877,15 +3159,15 @@
     },
     {
       "instrument_name": "BTC-18DEC26-61000-C",
-      "volume": 7.4,
-      "volume_usd": 17729.15,
-      "open_interest": 99.6
+      "volume": 94.3,
+      "volume_usd": 70641.19,
+      "open_interest": 93.7
     },
     {
       "instrument_name": "BTC-5DEC26-60000-C",
-      "volume": 36.9,
-      "volume_usd": 33255.55,
-      "open_interest": 9.1
+      "volume": 161.9,
+      "volume_usd": 97287.69,
+      "open_interest": 175.6
     },
     {
       "instrument_name": "BTC-25DEC26-180000-P",
@@ -2895,14 +3177,20 @@
     },
     {
       "instrument_name": "BTC-29JAN27-58000-P",
-      "volume": 203.7,
-      "volume_usd": 645257.65,
-      "open_interest": 2242.0
+      "volume": 38.7,
+      "volume_usd": 262527.98,
+      "open_interest": 2328.7
     },
     {
       "instrument_name": "BTC-24SEP27-112000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-18DEC26-52000-P",
+      "volume": 116.0,
+      "volume_usd": 156581.9,
       "open_interest": 0.0
     },
     {
@@ -2913,8 +3201,8 @@
     },
     {
       "instrument_name": "BTC-5DEC26-62000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.2,
+      "volume_usd": 1719.31,
       "open_interest": 0.0
     },
     {
@@ -2931,9 +3219,9 @@
     },
     {
       "instrument_name": "BTC-25JUN27-76000-C",
-      "volume": 0.1,
-      "volume_usd": 311.44,
-      "open_interest": 61.1
+      "volume": 6.9,
+      "volume_usd": 19487.55,
+      "open_interest": 65.1
     },
     {
       "instrument_name": "BTC-29JAN27-78000-P",
@@ -2943,45 +3231,51 @@
     },
     {
       "instrument_name": "BTC-25DEC26-35000-P",
-      "volume": 12.0,
-      "volume_usd": 713.83,
-      "open_interest": 2879.9
+      "volume": 1581.6,
+      "volume_usd": 415883.88,
+      "open_interest": 2860.0
     },
     {
       "instrument_name": "BTC-29JAN27-106000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.5,
+      "volume_usd": 11.58,
       "open_interest": 164.5
     },
     {
-      "instrument_name": "BTC-4DEC26-40000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 454.0
+      "instrument_name": "BTC-7DEC26-57000-C",
+      "volume": 7.2,
+      "volume_usd": 3719.43,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-67000-C",
-      "volume": 19.9,
-      "volume_usd": 13181.43,
-      "open_interest": 954.2
+      "volume": 115.6,
+      "volume_usd": 56194.89,
+      "open_interest": 1036.5
+    },
+    {
+      "instrument_name": "BTC-4DEC26-40000-P",
+      "volume": 539.6,
+      "volume_usd": 38763.56,
+      "open_interest": 454.0
     },
     {
       "instrument_name": "BTC-5DEC26-63500-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.6,
+      "volume_usd": 6034.96,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-11DEC26-65000-C",
-      "volume": 24.4,
-      "volume_usd": 9575.94,
-      "open_interest": 608.7
+      "volume": 139.8,
+      "volume_usd": 17321.45,
+      "open_interest": 626.0
     },
     {
       "instrument_name": "BTC-29JAN27-75000-C",
-      "volume": 9.8,
-      "volume_usd": 5407.94,
-      "open_interest": 528.4
+      "volume": 397.5,
+      "volume_usd": 101959.72,
+      "open_interest": 519.9
     },
     {
       "instrument_name": "BTC-24SEP27-98000-P",
@@ -2991,15 +3285,27 @@
     },
     {
       "instrument_name": "BTC-26MAR27-50000-P",
-      "volume": 514.6,
-      "volume_usd": 1130473.09,
-      "open_interest": 3032.1
+      "volume": 779.9,
+      "volume_usd": 3800037.57,
+      "open_interest": 2866.7
+    },
+    {
+      "instrument_name": "BTC-26FEB27-47000-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26MAR27-190000-C",
+      "volume": 39.0,
+      "volume_usd": 1568.32,
+      "open_interest": 775.4
+    },
+    {
+      "instrument_name": "BTC-5DEC26-52500-C",
       "volume": 0.0,
       "volume_usd": 0.0,
-      "open_interest": 775.4
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-110000-C",
@@ -3009,15 +3315,27 @@
     },
     {
       "instrument_name": "BTC-24SEP27-65000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 137.4
+      "volume": 10.4,
+      "volume_usd": 141612.28,
+      "open_interest": 135.1
+    },
+    {
+      "instrument_name": "BTC-7DEC26-57500-C",
+      "volume": 11.9,
+      "volume_usd": 4699.86,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-4DEC26-57000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 151.7,
+      "volume_usd": 59481.8,
       "open_interest": 63.6
+    },
+    {
+      "instrument_name": "BTC-18DEC26-45000-P",
+      "volume": 1190.1,
+      "volume_usd": 1308214.56,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25JUN27-190000-P",
@@ -3027,15 +3345,15 @@
     },
     {
       "instrument_name": "BTC-26FEB27-58000-P",
-      "volume": 2.6,
-      "volume_usd": 9305.18,
-      "open_interest": 25.1
+      "volume": 8.0,
+      "volume_usd": 53215.83,
+      "open_interest": 27.5
     },
     {
       "instrument_name": "BTC-29JAN27-61000-P",
-      "volume": 2.9,
-      "volume_usd": 11919.47,
-      "open_interest": 64.5
+      "volume": 11.7,
+      "volume_usd": 73950.72,
+      "open_interest": 62.9
     },
     {
       "instrument_name": "BTC-29JAN27-100000-P",
@@ -3044,16 +3362,10 @@
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-3DEC26-66000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
-    },
-    {
       "instrument_name": "BTC-29JAN27-76000-C",
-      "volume": 125.5,
-      "volume_usd": 64978.46,
-      "open_interest": 484.3
+      "volume": 26.4,
+      "volume_usd": 7004.72,
+      "open_interest": 458.3
     },
     {
       "instrument_name": "BTC-25JUN27-102000-P",
@@ -3063,33 +3375,39 @@
     },
     {
       "instrument_name": "BTC-11DEC26-54000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 236.5,
+      "volume_usd": 533479.03,
       "open_interest": 9.6
     },
     {
       "instrument_name": "BTC-26MAR27-76000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 1107.5
+      "volume": 0.3,
+      "volume_usd": 6674.12,
+      "open_interest": 1107.4
     },
     {
       "instrument_name": "BTC-6DEC26-60000-C",
-      "volume": 1.2,
-      "volume_usd": 1109.81,
+      "volume": 80.1,
+      "volume_usd": 48591.73,
+      "open_interest": 70.6
+    },
+    {
+      "instrument_name": "BTC-7DEC26-62000-C",
+      "volume": 9.2,
+      "volume_usd": 345.75,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-82000-C",
-      "volume": 9.0,
-      "volume_usd": 293.1,
-      "open_interest": 1745.5
+      "volume": 77.8,
+      "volume_usd": 2458.35,
+      "open_interest": 1736.9
     },
     {
       "instrument_name": "BTC-6DEC26-58500-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 145.4,
+      "volume_usd": 84196.54,
+      "open_interest": 143.0
     },
     {
       "instrument_name": "BTC-25JUN27-108000-P",
@@ -3098,22 +3416,28 @@
       "open_interest": 0.2
     },
     {
+      "instrument_name": "BTC-6DEC26-46000-P",
+      "volume": 25.2,
+      "volume_usd": 19401.94,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-29JAN27-63000-C",
-      "volume": 1.6,
-      "volume_usd": 4486.2,
-      "open_interest": 119.9
+      "volume": 41.3,
+      "volume_usd": 73025.87,
+      "open_interest": 123.3
     },
     {
       "instrument_name": "BTC-11DEC26-64000-C",
-      "volume": 86.4,
-      "volume_usd": 63822.56,
-      "open_interest": 412.0
+      "volume": 278.9,
+      "volume_usd": 41912.35,
+      "open_interest": 431.4
     },
     {
       "instrument_name": "BTC-5DEC26-55000-P",
-      "volume": 65.5,
-      "volume_usd": 8200.69,
-      "open_interest": 65.6
+      "volume": 677.2,
+      "volume_usd": 418019.87,
+      "open_interest": 264.8
     },
     {
       "instrument_name": "BTC-25DEC26-130000-P",
@@ -3123,8 +3447,8 @@
     },
     {
       "instrument_name": "BTC-11DEC26-57000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 233.4,
+      "volume_usd": 256718.58,
       "open_interest": 46.7
     },
     {
@@ -3135,15 +3459,21 @@
     },
     {
       "instrument_name": "BTC-29JAN27-54000-P",
-      "volume": 55.8,
-      "volume_usd": 103378.53,
-      "open_interest": 931.1
+      "volume": 545.4,
+      "volume_usd": 2026002.25,
+      "open_interest": 918.5
     },
     {
       "instrument_name": "BTC-25DEC26-30000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 340.6
+    },
+    {
+      "instrument_name": "BTC-5DEC26-51000-P",
+      "volume": 87.4,
+      "volume_usd": 80999.99,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-180000-C",
@@ -3153,14 +3483,14 @@
     },
     {
       "instrument_name": "BTC-26FEB27-61000-C",
-      "volume": 1.2,
-      "volume_usd": 5608.3,
-      "open_interest": 1.2
+      "volume": 14.7,
+      "volume_usd": 45223.2,
+      "open_interest": 3.1
     },
     {
       "instrument_name": "BTC-29JAN27-67000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.3,
+      "volume_usd": 3929.85,
       "open_interest": 115.3
     },
     {
@@ -3177,14 +3507,14 @@
     },
     {
       "instrument_name": "BTC-6DEC26-62500-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.4,
+      "volume_usd": 3649.92,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26FEB27-52000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 21.8,
+      "volume_usd": 139667.99,
       "open_interest": 0.0
     },
     {
@@ -3194,10 +3524,16 @@
       "open_interest": 239.6
     },
     {
+      "instrument_name": "BTC-11DEC26-48000-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-25DEC26-62000-P",
-      "volume": 585.6,
-      "volume_usd": 2146313.1,
-      "open_interest": 2550.0
+      "volume": 183.5,
+      "volume_usd": 858239.94,
+      "open_interest": 3069.1
     },
     {
       "instrument_name": "BTC-24SEP27-140000-C",
@@ -3206,40 +3542,58 @@
       "open_interest": 714.7
     },
     {
+      "instrument_name": "BTC-7DEC26-54000-C",
+      "volume": 28.1,
+      "volume_usd": 39845.53,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-25JUN27-96000-C",
-      "volume": 0.4,
-      "volume_usd": 386.19,
+      "volume": 5.5,
+      "volume_usd": 4218.55,
       "open_interest": 131.5
     },
     {
       "instrument_name": "BTC-6DEC26-66000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.1,
+      "volume_usd": 1.75,
+      "open_interest": 0.2
+    },
+    {
+      "instrument_name": "BTC-7DEC26-47000-C",
+      "volume": 2.0,
+      "volume_usd": 10327.64,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-4DEC26-68000-C",
-      "volume": 78.2,
-      "volume_usd": 1078.27,
-      "open_interest": 1040.5
+      "volume": 59.9,
+      "volume_usd": 320.26,
+      "open_interest": 1044.3
     },
     {
       "instrument_name": "BTC-26MAR27-200000-C",
-      "volume": 0.2,
-      "volume_usd": 2.45,
+      "volume": 8.0,
+      "volume_usd": 211.35,
       "open_interest": 685.9
     },
     {
       "instrument_name": "BTC-6DEC26-67000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.3,
+      "volume_usd": 4073.31,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-7DEC26-61000-C",
+      "volume": 65.7,
+      "volume_usd": 6846.3,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26FEB27-62000-C",
-      "volume": 2.1,
-      "volume_usd": 9275.42,
-      "open_interest": 2.4
+      "volume": 353.9,
+      "volume_usd": 1054270.75,
+      "open_interest": 14.1
     },
     {
       "instrument_name": "BTC-25DEC26-140000-P",
@@ -3261,14 +3615,14 @@
     },
     {
       "instrument_name": "BTC-5DEC26-61000-C",
-      "volume": 25.7,
-      "volume_usd": 19201.85,
-      "open_interest": 20.6
+      "volume": 5.3,
+      "volume_usd": 532.8,
+      "open_interest": 27.3
     },
     {
       "instrument_name": "BTC-24SEP27-102000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.6,
+      "volume_usd": 1845.7,
       "open_interest": 28.7
     },
     {
@@ -3279,8 +3633,8 @@
     },
     {
       "instrument_name": "BTC-26FEB27-53000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 62.1,
+      "volume_usd": 347542.09,
       "open_interest": 0.0
     },
     {
@@ -3291,9 +3645,15 @@
     },
     {
       "instrument_name": "BTC-25JUN27-100000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.0,
+      "volume_usd": 43138.46,
       "open_interest": 9.4
+    },
+    {
+      "instrument_name": "BTC-7DEC26-53000-C",
+      "volume": 15.1,
+      "volume_usd": 21841.19,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-29JAN27-108000-P",
@@ -3303,45 +3663,39 @@
     },
     {
       "instrument_name": "BTC-11DEC26-54000-P",
-      "volume": 32.3,
-      "volume_usd": 10917.16,
-      "open_interest": 337.5
+      "volume": 332.6,
+      "volume_usd": 414856.2,
+      "open_interest": 450.0
     },
     {
       "instrument_name": "BTC-26FEB27-80000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.6,
+      "volume_usd": 15608.68,
       "open_interest": 0.1
     },
     {
-      "instrument_name": "BTC-3DEC26-59500-C",
-      "volume": 46.7,
-      "volume_usd": 35773.11,
-      "open_interest": 20.6
-    },
-    {
       "instrument_name": "BTC-26MAR27-95000-C",
-      "volume": 5.0,
-      "volume_usd": 1211.06,
-      "open_interest": 1200.3
+      "volume": 30.5,
+      "volume_usd": 5837.68,
+      "open_interest": 1200.1
     },
     {
       "instrument_name": "BTC-25DEC26-70000-C",
-      "volume": 344.9,
-      "volume_usd": 128952.88,
-      "open_interest": 4133.6
+      "volume": 171.1,
+      "volume_usd": 22309.28,
+      "open_interest": 4132.9
     },
     {
       "instrument_name": "BTC-4DEC26-59500-P",
-      "volume": 147.0,
-      "volume_usd": 83029.5,
-      "open_interest": 134.0
+      "volume": 150.6,
+      "volume_usd": 150863.17,
+      "open_interest": 155.2
     },
     {
       "instrument_name": "BTC-25DEC26-30000-P",
-      "volume": 42.7,
-      "volume_usd": 1677.18,
-      "open_interest": 2696.7
+      "volume": 712.2,
+      "volume_usd": 148352.98,
+      "open_interest": 2719.6
     },
     {
       "instrument_name": "BTC-25JUN27-95000-P",
@@ -3351,56 +3705,68 @@
     },
     {
       "instrument_name": "BTC-24SEP27-70000-C",
-      "volume": 27.0,
-      "volume_usd": 194664.3,
-      "open_interest": 6161.3
+      "volume": 34.3,
+      "volume_usd": 178507.42,
+      "open_interest": 6161.8
     },
     {
       "instrument_name": "BTC-5DEC26-57500-C",
+      "volume": 20.3,
+      "volume_usd": 5452.2,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-25JUN27-82000-P",
+      "volume": 61.3,
+      "volume_usd": 1843084.1,
+      "open_interest": 178.4
+    },
+    {
+      "instrument_name": "BTC-7DEC26-58000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-25JUN27-82000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 178.4
-    },
-    {
       "instrument_name": "BTC-25JUN27-200000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 8.5,
+      "volume_usd": 748.15,
       "open_interest": 231.3
     },
     {
-      "instrument_name": "BTC-24SEP27-45000-C",
+      "instrument_name": "BTC-5DEC26-53500-P",
       "volume": 0.0,
       "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-24SEP27-45000-C",
+      "volume": 10.1,
+      "volume_usd": 154255.92,
       "open_interest": 3.4
     },
     {
       "instrument_name": "BTC-29JAN27-46000-P",
-      "volume": 30.7,
-      "volume_usd": 24054.02,
-      "open_interest": 258.3
+      "volume": 508.7,
+      "volume_usd": 1124995.0,
+      "open_interest": 339.3
     },
     {
       "instrument_name": "BTC-29JAN27-82000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.3,
+      "volume_usd": 38724.78,
       "open_interest": 37.6
     },
     {
       "instrument_name": "BTC-25DEC26-105000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 3.0,
+      "volume_usd": 15.95,
       "open_interest": 1083.7
     },
     {
       "instrument_name": "BTC-24SEP27-160000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.0,
+      "volume_usd": 195.45,
       "open_interest": 172.9
     },
     {
@@ -3411,32 +3777,32 @@
     },
     {
       "instrument_name": "BTC-25DEC26-52000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 393.5,
+      "volume_usd": 1551566.37,
       "open_interest": 18.8
     },
     {
-      "instrument_name": "BTC-3DEC26-60000-P",
-      "volume": 605.5,
-      "volume_usd": 342977.15,
-      "open_interest": 587.7
-    },
-    {
       "instrument_name": "BTC-11DEC26-60000-P",
-      "volume": 134.3,
-      "volume_usd": 246097.44,
-      "open_interest": 671.3
+      "volume": 104.4,
+      "volume_usd": 578167.68,
+      "open_interest": 667.8
     },
     {
       "instrument_name": "BTC-24SEP27-116000-C",
-      "volume": 5.2,
-      "volume_usd": 4408.37,
+      "volume": 6.2,
+      "volume_usd": 3944.62,
       "open_interest": 27.1
     },
     {
+      "instrument_name": "BTC-7DEC26-55000-C",
+      "volume": 14.1,
+      "volume_usd": 14551.43,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-25DEC26-94000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.6,
+      "volume_usd": 25879.64,
       "open_interest": 5.9
     },
     {
@@ -3447,45 +3813,57 @@
     },
     {
       "instrument_name": "BTC-29JAN27-53000-P",
-      "volume": 11.8,
-      "volume_usd": 19592.99,
-      "open_interest": 51.3
+      "volume": 110.1,
+      "volume_usd": 348011.59,
+      "open_interest": 110.0
     },
     {
       "instrument_name": "BTC-25JUN27-66000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 25.6,
+      "volume_usd": 120892.93,
       "open_interest": 72.0
     },
     {
       "instrument_name": "BTC-24SEP27-105000-C",
-      "volume": 42.6,
-      "volume_usd": 55137.4,
+      "volume": 0.3,
+      "volume_usd": 264.11,
       "open_interest": 76.3
     },
     {
       "instrument_name": "BTC-6DEC26-65000-P",
+      "volume": 0.2,
+      "volume_usd": 2319.88,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-25JUN27-66000-P",
+      "volume": 0.6,
+      "volume_usd": 8740.23,
+      "open_interest": 180.8
+    },
+    {
+      "instrument_name": "BTC-18DEC26-40000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-25JUN27-66000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 181.0
-    },
-    {
       "instrument_name": "BTC-25DEC26-94000-C",
-      "volume": 6.3,
-      "volume_usd": 76.37,
+      "volume": 1.3,
+      "volume_usd": 19.05,
       "open_interest": 1283.9
     },
     {
+      "instrument_name": "BTC-6DEC26-40000-P",
+      "volume": 115.0,
+      "volume_usd": 24828.92,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-24SEP27-64000-C",
-      "volume": 0.1,
-      "volume_usd": 970.64,
-      "open_interest": 120.0
+      "volume": 4.5,
+      "volume_usd": 30655.93,
+      "open_interest": 119.9
     },
     {
       "instrument_name": "BTC-24SEP27-170000-C",
@@ -3507,9 +3885,9 @@
     },
     {
       "instrument_name": "BTC-29JAN27-64000-C",
-      "volume": 152.4,
-      "volume_usd": 374890.37,
-      "open_interest": 590.3
+      "volume": 474.7,
+      "volume_usd": 866578.67,
+      "open_interest": 719.1
     },
     {
       "instrument_name": "BTC-25JUN27-160000-P",
@@ -3518,21 +3896,21 @@
       "open_interest": 0.1
     },
     {
-      "instrument_name": "BTC-3DEC26-65000-C",
-      "volume": 78.5,
-      "volume_usd": 874.16,
-      "open_interest": 80.3
+      "instrument_name": "BTC-6DEC26-52000-P",
+      "volume": 69.4,
+      "volume_usd": 97652.08,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-24SEP27-54000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 20.5,
+      "volume_usd": 197514.59,
       "open_interest": 0.5
     },
     {
       "instrument_name": "BTC-24SEP27-48000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 502.6,
+      "volume_usd": 3204807.9,
       "open_interest": 6032.0
     },
     {
@@ -3543,45 +3921,39 @@
     },
     {
       "instrument_name": "BTC-24SEP27-35000-P",
-      "volume": 0.1,
-      "volume_usd": 161.01,
+      "volume": 81.8,
+      "volume_usd": 219904.86,
       "open_interest": 668.6
     },
     {
       "instrument_name": "BTC-18DEC26-65000-C",
-      "volume": 28.4,
-      "volume_usd": 28027.99,
-      "open_interest": 284.2
+      "volume": 34.1,
+      "volume_usd": 14546.72,
+      "open_interest": 297.9
     },
     {
       "instrument_name": "BTC-26MAR27-85000-C",
-      "volume": 106.2,
-      "volume_usd": 60400.21,
-      "open_interest": 880.4
+      "volume": 8.7,
+      "volume_usd": 3801.03,
+      "open_interest": 819.5
     },
     {
       "instrument_name": "BTC-11DEC26-57000-P",
-      "volume": 238.8,
-      "volume_usd": 185188.42,
-      "open_interest": 655.0
+      "volume": 186.1,
+      "volume_usd": 329962.74,
+      "open_interest": 757.8
     },
     {
       "instrument_name": "BTC-11DEC26-55000-C",
-      "volume": 6.4,
-      "volume_usd": 33137.93,
+      "volume": 256.3,
+      "volume_usd": 406040.78,
       "open_interest": 16.1
     },
     {
       "instrument_name": "BTC-25JUN27-102000-C",
-      "volume": 0.2,
-      "volume_usd": 125.89,
-      "open_interest": 102.1
-    },
-    {
-      "instrument_name": "BTC-29JAN27-66000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
-      "open_interest": 290.3
+      "open_interest": 102.1
     },
     {
       "instrument_name": "BTC-25DEC26-110000-P",
@@ -3590,40 +3962,40 @@
       "open_interest": 81.5
     },
     {
+      "instrument_name": "BTC-29JAN27-66000-P",
+      "volume": 18.0,
+      "volume_usd": 197716.31,
+      "open_interest": 280.3
+    },
+    {
       "instrument_name": "BTC-29JAN27-57000-P",
-      "volume": 51.1,
-      "volume_usd": 137767.9,
-      "open_interest": 97.2
+      "volume": 74.7,
+      "volume_usd": 392767.6,
+      "open_interest": 144.9
     },
     {
       "instrument_name": "BTC-26MAR27-52000-P",
-      "volume": 2.3,
-      "volume_usd": 6169.03,
-      "open_interest": 443.0
-    },
-    {
-      "instrument_name": "BTC-3DEC26-57000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 107.8,
+      "volume_usd": 640753.94,
+      "open_interest": 448.0
     },
     {
       "instrument_name": "BTC-6DEC26-56000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 34.6,
+      "volume_usd": 31667.63,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-6DEC26-63000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.4,
+      "volume_usd": 3827.23,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25JUN27-60000-P",
-      "volume": 0.5,
-      "volume_usd": 3384.13,
-      "open_interest": 489.2
+      "volume": 6.2,
+      "volume_usd": 67407.14,
+      "open_interest": 489.4
     },
     {
       "instrument_name": "BTC-25DEC26-125000-P",
@@ -3632,10 +4004,10 @@
       "open_interest": 8.1
     },
     {
-      "instrument_name": "BTC-25JUN27-112000-C",
+      "instrument_name": "BTC-6DEC26-47000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
-      "open_interest": 15.1
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26FEB27-46000-C",
@@ -3644,10 +4016,16 @@
       "open_interest": 0.0
     },
     {
+      "instrument_name": "BTC-25JUN27-112000-C",
+      "volume": 0.2,
+      "volume_usd": 74.4,
+      "open_interest": 15.2
+    },
+    {
       "instrument_name": "BTC-29JAN27-56000-P",
-      "volume": 49.4,
-      "volume_usd": 116868.08,
-      "open_interest": 591.8
+      "volume": 61.7,
+      "volume_usd": 249463.32,
+      "open_interest": 605.6
     },
     {
       "instrument_name": "BTC-26MAR27-110000-P",
@@ -3657,129 +4035,105 @@
     },
     {
       "instrument_name": "BTC-26MAR27-52000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 51.5,
+      "volume_usd": 382602.85,
       "open_interest": 10.0
     },
     {
       "instrument_name": "BTC-6DEC26-64000-C",
-      "volume": 0.2,
-      "volume_usd": 22.79,
-      "open_interest": 0.0
+      "volume": 50.6,
+      "volume_usd": 1876.19,
+      "open_interest": 38.2
     },
     {
       "instrument_name": "BTC-24SEP27-220000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 3.0,
+      "volume_usd": 484021.88,
       "open_interest": 0.4
     },
     {
       "instrument_name": "BTC-25JUN27-50000-P",
-      "volume": 0.1,
-      "volume_usd": 341.66,
-      "open_interest": 514.3
-    },
-    {
-      "instrument_name": "BTC-3DEC26-55000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 66.5,
+      "volume_usd": 272089.42,
+      "open_interest": 540.8
     },
     {
       "instrument_name": "BTC-26MAR27-68000-C",
-      "volume": 7.4,
-      "volume_usd": 22266.71,
-      "open_interest": 718.4
+      "volume": 18.5,
+      "volume_usd": 35209.69,
+      "open_interest": 725.5
     },
     {
       "instrument_name": "BTC-5DEC26-56000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 32.2,
+      "volume_usd": 20234.96,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-52000-P",
-      "volume": 41.1,
-      "volume_usd": 24392.69,
-      "open_interest": 1779.7
+      "volume": 2484.9,
+      "volume_usd": 7284331.98,
+      "open_interest": 1778.2
     },
     {
       "instrument_name": "BTC-29JAN27-50000-C",
-      "volume": 100.0,
-      "volume_usd": 1192973.86,
+      "volume": 37.8,
+      "volume_usd": 261855.12,
       "open_interest": 114.5
     },
     {
       "instrument_name": "BTC-29JAN27-64000-P",
-      "volume": 3.0,
-      "volume_usd": 17224.04,
+      "volume": 0.4,
+      "volume_usd": 4881.77,
       "open_interest": 177.0
     },
     {
       "instrument_name": "BTC-25DEC26-96000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.3,
+      "volume_usd": 4.43,
       "open_interest": 1781.1
     },
     {
       "instrument_name": "BTC-24SEP27-54000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 3.7,
+      "volume_usd": 34457.3,
       "open_interest": 14.0
     },
     {
-      "instrument_name": "BTC-3DEC26-61500-P",
-      "volume": 4.2,
-      "volume_usd": 4770.02,
-      "open_interest": 16.2
-    },
-    {
       "instrument_name": "BTC-24SEP27-125000-C",
-      "volume": 53.0,
-      "volume_usd": 31339.41,
+      "volume": 4.1,
+      "volume_usd": 2108.95,
       "open_interest": 699.6
     },
     {
       "instrument_name": "BTC-25JUN27-170000-C",
-      "volume": 1.0,
-      "volume_usd": 65.32,
-      "open_interest": 283.7
-    },
-    {
-      "instrument_name": "BTC-3DEC26-61000-C",
-      "volume": 44.4,
-      "volume_usd": 14710.75,
-      "open_interest": 120.2
+      "volume": 10.2,
+      "volume_usd": 1461.84,
+      "open_interest": 283.9
     },
     {
       "instrument_name": "BTC-24SEP27-80000-C",
-      "volume": 0.6,
-      "volume_usd": 2528.52,
-      "open_interest": 263.0
+      "volume": 36.2,
+      "volume_usd": 102957.47,
+      "open_interest": 265.6
     },
     {
       "instrument_name": "BTC-25DEC26-68000-C",
-      "volume": 1362.2,
-      "volume_usd": 699476.31,
-      "open_interest": 2943.1
+      "volume": 1257.2,
+      "volume_usd": 216072.51,
+      "open_interest": 3339.4
     },
     {
-      "instrument_name": "BTC-3DEC26-64000-P",
+      "instrument_name": "BTC-25JUN27-48000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-24SEP27-76000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 2.7,
+      "volume_usd": 9259.96,
       "open_interest": 48.5
-    },
-    {
-      "instrument_name": "BTC-24SEP27-52000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 50.3
     },
     {
       "instrument_name": "BTC-25JUN27-40000-C",
@@ -3788,58 +4142,58 @@
       "open_interest": 60.3
     },
     {
+      "instrument_name": "BTC-24SEP27-52000-C",
+      "volume": 21.3,
+      "volume_usd": 233038.36,
+      "open_interest": 50.3
+    },
+    {
       "instrument_name": "BTC-4DEC26-74000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.2
     },
     {
-      "instrument_name": "BTC-3DEC26-57000-P",
-      "volume": 67.4,
-      "volume_usd": 4052.92,
-      "open_interest": 120.0
-    },
-    {
       "instrument_name": "BTC-24SEP27-85000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 4.2,
+      "volume_usd": 9438.52,
       "open_interest": 22.5
     },
     {
       "instrument_name": "BTC-29JAN27-115000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.1,
+      "volume_usd": 1.55,
       "open_interest": 72.0
     },
     {
       "instrument_name": "BTC-26MAR27-100000-C",
-      "volume": 150.3,
-      "volume_usd": 27084.21,
-      "open_interest": 1200.5
+      "volume": 25.2,
+      "volume_usd": 4321.1,
+      "open_interest": 1351.4
     },
     {
       "instrument_name": "BTC-26MAR27-68000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 701.4
+      "volume": 1.8,
+      "volume_usd": 27148.48,
+      "open_interest": 700.9
     },
     {
       "instrument_name": "BTC-24SEP27-88000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 5.6,
+      "volume_usd": 11364.74,
       "open_interest": 29.4
     },
     {
       "instrument_name": "BTC-11DEC26-45000-P",
-      "volume": 4.6,
-      "volume_usd": 312.12,
-      "open_interest": 305.9
+      "volume": 755.9,
+      "volume_usd": 444494.14,
+      "open_interest": 356.2
     },
     {
       "instrument_name": "BTC-18DEC26-62000-C",
-      "volume": 508.2,
-      "volume_usd": 903900.55,
-      "open_interest": 687.6
+      "volume": 57.6,
+      "volume_usd": 31592.71,
+      "open_interest": 688.8
     },
     {
       "instrument_name": "BTC-24SEP27-120000-P",
@@ -3849,9 +4203,9 @@
     },
     {
       "instrument_name": "BTC-4DEC26-58500-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.5
+      "volume": 55.6,
+      "volume_usd": 12483.46,
+      "open_interest": 12.0
     },
     {
       "instrument_name": "BTC-11DEC26-45000-C",
@@ -3867,14 +4221,14 @@
     },
     {
       "instrument_name": "BTC-25JUN27-52000-P",
-      "volume": 4.2,
-      "volume_usd": 17324.12,
-      "open_interest": 1288.3
+      "volume": 821.2,
+      "volume_usd": 5909994.06,
+      "open_interest": 1281.8
     },
     {
       "instrument_name": "BTC-6DEC26-54000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 20.6,
+      "volume_usd": 27814.46,
       "open_interest": 0.0
     },
     {
@@ -3884,9 +4238,21 @@
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-4DEC26-64000-P",
+      "instrument_name": "BTC-7DEC26-45000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-7DEC26-47000-P",
+      "volume": 48.1,
+      "volume_usd": 27941.69,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-4DEC26-64000-P",
+      "volume": 9.4,
+      "volume_usd": 111586.38,
       "open_interest": 444.6
     },
     {
@@ -3897,9 +4263,9 @@
     },
     {
       "instrument_name": "BTC-4DEC26-59500-C",
-      "volume": 1.1,
-      "volume_usd": 1173.2,
-      "open_interest": 25.7
+      "volume": 114.5,
+      "volume_usd": 42493.19,
+      "open_interest": 114.1
     },
     {
       "instrument_name": "BTC-26MAR27-125000-P",
@@ -3908,22 +4274,28 @@
       "open_interest": 0.1
     },
     {
+      "instrument_name": "BTC-6DEC26-56500-C",
+      "volume": 12.5,
+      "volume_usd": 6786.59,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-26MAR27-115000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 61.1,
+      "volume_usd": 5413.97,
       "open_interest": 619.2
+    },
+    {
+      "instrument_name": "BTC-29JAN27-69000-C",
+      "volume": 70.4,
+      "volume_usd": 44051.1,
+      "open_interest": 664.4
     },
     {
       "instrument_name": "BTC-29JAN27-88000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
-    },
-    {
-      "instrument_name": "BTC-29JAN27-69000-C",
-      "volume": 9.2,
-      "volume_usd": 11242.78,
-      "open_interest": 659.8
     },
     {
       "instrument_name": "BTC-26FEB27-90000-P",
@@ -3933,75 +4305,75 @@
     },
     {
       "instrument_name": "BTC-26MAR27-86000-C",
-      "volume": 103.0,
-      "volume_usd": 60195.88,
-      "open_interest": 855.8
-    },
-    {
-      "instrument_name": "BTC-3DEC26-58500-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 25.7
+      "volume": 6.7,
+      "volume_usd": 2643.88,
+      "open_interest": 856.8
     },
     {
       "instrument_name": "BTC-6DEC26-59500-C",
+      "volume": 27.1,
+      "volume_usd": 5954.13,
+      "open_interest": 7.4
+    },
+    {
+      "instrument_name": "BTC-25JUN27-80000-P",
+      "volume": 26.1,
+      "volume_usd": 681506.34,
+      "open_interest": 327.8
+    },
+    {
+      "instrument_name": "BTC-25DEC26-55000-P",
+      "volume": 1162.2,
+      "volume_usd": 3450413.21,
+      "open_interest": 4057.1
+    },
+    {
+      "instrument_name": "BTC-6DEC26-49000-P",
+      "volume": 24.5,
+      "volume_usd": 23452.48,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-4DEC26-65000-C",
+      "volume": 67.4,
+      "volume_usd": 609.45,
+      "open_interest": 558.0
+    },
+    {
+      "instrument_name": "BTC-29JAN27-49000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-25JUN27-80000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 327.8
-    },
-    {
-      "instrument_name": "BTC-25DEC26-55000-P",
-      "volume": 564.7,
-      "volume_usd": 584678.28,
-      "open_interest": 3700.5
-    },
-    {
-      "instrument_name": "BTC-4DEC26-65000-C",
-      "volume": 140.0,
-      "volume_usd": 8554.39,
-      "open_interest": 574.8
-    },
-    {
-      "instrument_name": "BTC-3DEC26-63000-C",
-      "volume": 93.5,
-      "volume_usd": 14790.93,
-      "open_interest": 84.4
-    },
-    {
-      "instrument_name": "BTC-3DEC26-54000-P",
-      "volume": 41.6,
-      "volume_usd": 651.48,
-      "open_interest": 56.8
-    },
-    {
       "instrument_name": "BTC-25JUN27-30000-P",
-      "volume": 0.2,
-      "volume_usd": 142.04,
-      "open_interest": 702.7
+      "volume": 178.3,
+      "volume_usd": 239094.35,
+      "open_interest": 702.0
     },
     {
       "instrument_name": "BTC-26FEB27-85000-C",
-      "volume": 4.9,
-      "volume_usd": 1625.96,
+      "volume": 131.5,
+      "volume_usd": 28466.14,
       "open_interest": 63.0
     },
     {
       "instrument_name": "BTC-29JAN27-54000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 30.0,
+      "volume_usd": 140630.56,
       "open_interest": 47.9
     },
     {
       "instrument_name": "BTC-25DEC26-59000-P",
-      "volume": 1.1,
-      "volume_usd": 2611.14,
-      "open_interest": 1.0
+      "volume": 238.0,
+      "volume_usd": 766886.16,
+      "open_interest": 291.4
+    },
+    {
+      "instrument_name": "BTC-6DEC26-46000-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-4DEC26-40000-C",
@@ -4010,9 +4382,21 @@
       "open_interest": 0.0
     },
     {
+      "instrument_name": "BTC-6DEC26-50000-C",
+      "volume": 1.1,
+      "volume_usd": 3171.65,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-26FEB27-75000-C",
+      "volume": 5.0,
+      "volume_usd": 2516.79,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-24SEP27-210000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.1,
+      "volume_usd": 16.55,
       "open_interest": 126.4
     },
     {
@@ -4023,63 +4407,63 @@
     },
     {
       "instrument_name": "BTC-18DEC26-54000-P",
-      "volume": 558.7,
-      "volume_usd": 351467.14,
-      "open_interest": 597.6
+      "volume": 152.8,
+      "volume_usd": 404750.8,
+      "open_interest": 627.4
     },
     {
       "instrument_name": "BTC-25DEC26-73000-C",
-      "volume": 453.2,
-      "volume_usd": 72077.87,
+      "volume": 39.6,
+      "volume_usd": 3091.97,
       "open_interest": 760.6
     },
     {
       "instrument_name": "BTC-26MAR27-102000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 12.3,
+      "volume_usd": 2262.09,
       "open_interest": 142.9
     },
     {
-      "instrument_name": "BTC-24SEP27-82000-C",
-      "volume": 0.9,
-      "volume_usd": 3424.52,
-      "open_interest": 64.3
-    },
-    {
       "instrument_name": "BTC-25DEC26-78000-P",
-      "volume": 0.1,
-      "volume_usd": 1700.76,
+      "volume": 1.0,
+      "volume_usd": 21883.71,
       "open_interest": 1582.6
     },
     {
+      "instrument_name": "BTC-24SEP27-82000-C",
+      "volume": 3.0,
+      "volume_usd": 7874.48,
+      "open_interest": 64.3
+    },
+    {
+      "instrument_name": "BTC-5DEC26-40000-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-4DEC26-63000-C",
-      "volume": 574.1,
-      "volume_usd": 176387.85,
-      "open_interest": 812.3
+      "volume": 194.2,
+      "volume_usd": 4173.24,
+      "open_interest": 820.9
     },
     {
       "instrument_name": "BTC-25JUN27-76000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 6.3,
+      "volume_usd": 157160.85,
       "open_interest": 126.5
     },
     {
-      "instrument_name": "BTC-3DEC26-52000-P",
-      "volume": 97.8,
-      "volume_usd": 1293.3,
-      "open_interest": 371.4
-    },
-    {
-      "instrument_name": "BTC-3DEC26-60500-P",
-      "volume": 7.9,
-      "volume_usd": 5679.71,
-      "open_interest": 11.5
-    },
-    {
       "instrument_name": "BTC-25JUN27-78000-C",
-      "volume": 1.0,
-      "volume_usd": 2997.17,
+      "volume": 1.9,
+      "volume_usd": 3591.09,
       "open_interest": 155.0
+    },
+    {
+      "instrument_name": "BTC-7DEC26-45000-P",
+      "volume": 199.8,
+      "volume_usd": 103116.18,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-24SEP27-190000-P",
@@ -4089,14 +4473,14 @@
     },
     {
       "instrument_name": "BTC-26FEB27-57000-P",
-      "volume": 9.4,
-      "volume_usd": 33838.09,
-      "open_interest": 15.7
+      "volume": 6.2,
+      "volume_usd": 32078.69,
+      "open_interest": 29.7
     },
     {
       "instrument_name": "BTC-25JUN27-62000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 8.3,
+      "volume_usd": 52940.63,
       "open_interest": 185.3
     },
     {
@@ -4107,75 +4491,69 @@
     },
     {
       "instrument_name": "BTC-24SEP27-94000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 2.1,
+      "volume_usd": 3233.83,
       "open_interest": 31.5
     },
     {
       "instrument_name": "BTC-4DEC26-68000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.5,
+      "volume_usd": 4302.48,
       "open_interest": 297.4
     },
     {
       "instrument_name": "BTC-5DEC26-65000-C",
-      "volume": 32.4,
-      "volume_usd": 5221.23,
-      "open_interest": 32.7
+      "volume": 6.4,
+      "volume_usd": 177.83,
+      "open_interest": 40.5
     },
     {
       "instrument_name": "BTC-4DEC26-54000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 341.0,
+      "volume_usd": 333763.24,
       "open_interest": 6.5
     },
     {
       "instrument_name": "BTC-26MAR27-58000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 26.4,
+      "volume_usd": 140609.24,
       "open_interest": 110.6
     },
     {
       "instrument_name": "BTC-26FEB27-72000-C",
-      "volume": 3.7,
-      "volume_usd": 5416.4,
-      "open_interest": 54.9
+      "volume": 65.6,
+      "volume_usd": 49680.77,
+      "open_interest": 67.1
     },
     {
       "instrument_name": "BTC-5DEC26-60500-P",
-      "volume": 27.1,
-      "volume_usd": 34739.36,
-      "open_interest": 18.3
+      "volume": 3.6,
+      "volume_usd": 4105.79,
+      "open_interest": 21.9
     },
     {
       "instrument_name": "BTC-26MAR27-94000-C",
-      "volume": 52.6,
-      "volume_usd": 15937.19,
+      "volume": 33.4,
+      "volume_usd": 8244.83,
       "open_interest": 275.3
     },
     {
       "instrument_name": "BTC-6DEC26-59000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
-    },
-    {
-      "instrument_name": "BTC-3DEC26-59000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 2.2
+      "volume": 29.9,
+      "volume_usd": 12389.9,
+      "open_interest": 3.7
     },
     {
       "instrument_name": "BTC-26FEB27-64000-C",
-      "volume": 1.1,
-      "volume_usd": 4206.36,
-      "open_interest": 1.6
+      "volume": 10.8,
+      "volume_usd": 23123.69,
+      "open_interest": 1.7
     },
     {
       "instrument_name": "BTC-26MAR27-72000-C",
-      "volume": 0.2,
-      "volume_usd": 462.2,
-      "open_interest": 513.6
+      "volume": 17.3,
+      "volume_usd": 21359.75,
+      "open_interest": 514.2
     },
     {
       "instrument_name": "BTC-29JAN27-40000-C",
@@ -4185,39 +4563,63 @@
     },
     {
       "instrument_name": "BTC-24SEP27-52000-P",
-      "volume": 0.1,
-      "volume_usd": 499.14,
+      "volume": 567.7,
+      "volume_usd": 4676261.27,
       "open_interest": 500.2
     },
     {
       "instrument_name": "BTC-25JUN27-50000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 19.3,
+      "volume_usd": 216972.29,
       "open_interest": 28.8
     },
     {
-      "instrument_name": "BTC-25DEC26-55000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 80.1
-    },
-    {
-      "instrument_name": "BTC-4DEC26-60500-P",
-      "volume": 8.0,
-      "volume_usd": 6823.36,
-      "open_interest": 5.4
-    },
-    {
-      "instrument_name": "BTC-6DEC26-60500-C",
-      "volume": 2.2,
-      "volume_usd": 1574.92,
+      "instrument_name": "BTC-6DEC26-51000-P",
+      "volume": 116.8,
+      "volume_usd": 87865.07,
       "open_interest": 0.0
     },
     {
+      "instrument_name": "BTC-6DEC26-55500-C",
+      "volume": 29.3,
+      "volume_usd": 24627.39,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-26FEB27-35000-P",
+      "volume": 270.9,
+      "volume_usd": 226540.48,
+      "open_interest": 0.4
+    },
+    {
+      "instrument_name": "BTC-25DEC26-55000-C",
+      "volume": 278.9,
+      "volume_usd": 705321.85,
+      "open_interest": 80.1
+    },
+    {
+      "instrument_name": "BTC-7DEC26-52500-P",
+      "volume": 0.1,
+      "volume_usd": 233.52,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-4DEC26-60500-P",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 6.4
+    },
+    {
+      "instrument_name": "BTC-6DEC26-60500-C",
+      "volume": 76.1,
+      "volume_usd": 18196.24,
+      "open_interest": 27.3
+    },
+    {
       "instrument_name": "BTC-26FEB27-60000-P",
-      "volume": 100.5,
-      "volume_usd": 454785.16,
-      "open_interest": 133.4
+      "volume": 16.6,
+      "volume_usd": 84881.63,
+      "open_interest": 143.7
     },
     {
       "instrument_name": "BTC-25DEC26-240000-C",
@@ -4227,56 +4629,74 @@
     },
     {
       "instrument_name": "BTC-26FEB27-57000-C",
+      "volume": 2.6,
+      "volume_usd": 12760.13,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-24SEP27-50000-C",
+      "volume": 10.4,
+      "volume_usd": 120688.32,
+      "open_interest": 46.3
+    },
+    {
+      "instrument_name": "BTC-7DEC26-59000-C",
+      "volume": 29.9,
+      "volume_usd": 10921.91,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-18DEC26-56000-P",
+      "volume": 348.8,
+      "volume_usd": 1533068.98,
+      "open_interest": 361.9
+    },
+    {
+      "instrument_name": "BTC-7DEC26-59000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-24SEP27-50000-C",
+      "instrument_name": "BTC-26FEB27-59000-P",
+      "volume": 17.7,
+      "volume_usd": 99785.6,
+      "open_interest": 48.7
+    },
+    {
+      "instrument_name": "BTC-6DEC26-56500-P",
       "volume": 0.0,
       "volume_usd": 0.0,
-      "open_interest": 46.3
-    },
-    {
-      "instrument_name": "BTC-18DEC26-56000-P",
-      "volume": 111.3,
-      "volume_usd": 103718.37,
-      "open_interest": 259.2
-    },
-    {
-      "instrument_name": "BTC-26FEB27-59000-P",
-      "volume": 7.1,
-      "volume_usd": 31489.19,
-      "open_interest": 39.6
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26MAR27-66000-P",
-      "volume": 4.2,
-      "volume_usd": 36103.35,
-      "open_interest": 168.3
+      "volume": 0.5,
+      "volume_usd": 6437.49,
+      "open_interest": 166.9
     },
     {
       "instrument_name": "BTC-25DEC26-75000-C",
-      "volume": 5.4,
-      "volume_usd": 545.3,
-      "open_interest": 3146.8
+      "volume": 23.7,
+      "volume_usd": 1708.27,
+      "open_interest": 3146.7
     },
     {
       "instrument_name": "BTC-29JAN27-66000-C",
-      "volume": 0.2,
-      "volume_usd": 443.43,
-      "open_interest": 338.5
-    },
-    {
-      "instrument_name": "BTC-3DEC26-60000-C",
-      "volume": 122.3,
-      "volume_usd": 89205.42,
-      "open_interest": 59.9
+      "volume": 26.8,
+      "volume_usd": 32232.65,
+      "open_interest": 344.4
     },
     {
       "instrument_name": "BTC-6DEC26-67000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.7,
+      "volume_usd": 13.21,
+      "open_interest": 0.5
+    },
+    {
+      "instrument_name": "BTC-5DEC26-51000-C",
+      "volume": 9.8,
+      "volume_usd": 28388.47,
       "open_interest": 0.0
     },
     {
@@ -4286,51 +4706,69 @@
       "open_interest": 43.0
     },
     {
+      "instrument_name": "BTC-6DEC26-49000-C",
+      "volume": 7.8,
+      "volume_usd": 31173.43,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-26MAR27-35000-P",
-      "volume": 27.4,
-      "volume_usd": 14922.09,
-      "open_interest": 1368.0
+      "volume": 260.3,
+      "volume_usd": 370586.09,
+      "open_interest": 1370.8
+    },
+    {
+      "instrument_name": "BTC-7DEC26-52000-C",
+      "volume": 15.9,
+      "volume_usd": 37087.65,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25JUN27-30000-C",
-      "volume": 1.6,
-      "volume_usd": 51766.87,
+      "volume": 0.0,
+      "volume_usd": 0.0,
       "open_interest": 86.2
     },
     {
       "instrument_name": "BTC-4DEC26-45000-P",
-      "volume": 77.5,
-      "volume_usd": 465.71,
-      "open_interest": 777.3
+      "volume": 1019.1,
+      "volume_usd": 225175.13,
+      "open_interest": 913.9
+    },
+    {
+      "instrument_name": "BTC-7DEC26-52500-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-5DEC26-66000-C",
-      "volume": 19.5,
-      "volume_usd": 1478.27,
-      "open_interest": 18.6
+      "volume": 0.3,
+      "volume_usd": 4.75,
+      "open_interest": 21.0
     },
     {
       "instrument_name": "BTC-26MAR27-64000-P",
-      "volume": 1.7,
-      "volume_usd": 12132.38,
-      "open_interest": 154.8
+      "volume": 3.3,
+      "volume_usd": 27937.64,
+      "open_interest": 154.2
     },
     {
       "instrument_name": "BTC-24SEP27-115000-C",
-      "volume": 8.8,
-      "volume_usd": 7741.75,
+      "volume": 0.3,
+      "volume_usd": 201.01,
       "open_interest": 1049.3
     },
     {
       "instrument_name": "BTC-18DEC26-57000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 25.0
+      "volume": 55.6,
+      "volume_usd": 126029.9,
+      "open_interest": 25.5
     },
     {
       "instrument_name": "BTC-26MAR27-115000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.5,
+      "volume_usd": 30702.42,
       "open_interest": 3.0
     },
     {
@@ -4341,9 +4779,21 @@
     },
     {
       "instrument_name": "BTC-25JUN27-54000-P",
+      "volume": 18.1,
+      "volume_usd": 142361.43,
+      "open_interest": 153.3
+    },
+    {
+      "instrument_name": "BTC-25JUN27-75000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
-      "open_interest": 153.5
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-25JUN27-48000-P",
+      "volume": 0.3,
+      "volume_usd": 1876.06,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26FEB27-68000-P",
@@ -4365,20 +4815,20 @@
     },
     {
       "instrument_name": "BTC-26MAR27-180000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.2,
+      "volume_usd": 9.9,
       "open_interest": 1183.7
     },
     {
       "instrument_name": "BTC-26MAR27-84000-P",
-      "volume": 0.5,
-      "volume_usd": 11719.42,
+      "volume": 0.2,
+      "volume_usd": 4795.46,
       "open_interest": 418.6
     },
     {
       "instrument_name": "BTC-24SEP27-100000-C",
-      "volume": 73.6,
-      "volume_usd": 122157.47,
+      "volume": 8.4,
+      "volume_usd": 10048.59,
       "open_interest": 254.2
     },
     {
@@ -4388,10 +4838,16 @@
       "open_interest": 0.1
     },
     {
+      "instrument_name": "BTC-7DEC26-62000-P",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-29JAN27-68000-C",
-      "volume": 703.3,
-      "volume_usd": 1011372.45,
-      "open_interest": 1134.8
+      "volume": 22.8,
+      "volume_usd": 17810.71,
+      "open_interest": 1549.6
     },
     {
       "instrument_name": "BTC-26FEB27-76000-P",
@@ -4400,75 +4856,81 @@
       "open_interest": 0.0
     },
     {
+      "instrument_name": "BTC-6DEC26-57500-P",
+      "volume": 21.3,
+      "volume_usd": 20022.72,
+      "open_interest": 17.3
+    },
+    {
       "instrument_name": "BTC-11DEC26-59000-C",
-      "volume": 57.8,
-      "volume_usd": 166403.93,
-      "open_interest": 269.0
+      "volume": 1781.7,
+      "volume_usd": 832665.32,
+      "open_interest": 270.0
     },
     {
       "instrument_name": "BTC-11DEC26-63000-P",
-      "volume": 25.0,
-      "volume_usd": 73090.73,
-      "open_interest": 649.1
+      "volume": 68.0,
+      "volume_usd": 319944.18,
+      "open_interest": 594.1
     },
     {
       "instrument_name": "BTC-26FEB27-69000-C",
-      "volume": 1.9,
-      "volume_usd": 3761.07,
-      "open_interest": 30.8
+      "volume": 35.3,
+      "volume_usd": 34598.1,
+      "open_interest": 35.5
+    },
+    {
+      "instrument_name": "BTC-7DEC26-58000-C",
+      "volume": 9.7,
+      "volume_usd": 3623.02,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26FEB27-51000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.0,
+      "volume_usd": 7603.27,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26MAR27-88000-C",
-      "volume": 5.6,
-      "volume_usd": 2733.6,
-      "open_interest": 915.1
+      "volume": 15.7,
+      "volume_usd": 4682.35,
+      "open_interest": 914.7
     },
     {
       "instrument_name": "BTC-26MAR27-74000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.2,
+      "volume_usd": 4195.22,
       "open_interest": 550.4
     },
     {
       "instrument_name": "BTC-26MAR27-170000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 3.3,
+      "volume_usd": 122.61,
       "open_interest": 1259.5
     },
     {
       "instrument_name": "BTC-26MAR27-74000-C",
-      "volume": 2.2,
-      "volume_usd": 3795.23,
-      "open_interest": 172.3
-    },
-    {
-      "instrument_name": "BTC-3DEC26-59000-P",
-      "volume": 57.0,
-      "volume_usd": 20190.89,
-      "open_interest": 34.6
+      "volume": 68.4,
+      "volume_usd": 70619.65,
+      "open_interest": 174.2
     },
     {
       "instrument_name": "BTC-25DEC26-64000-P",
-      "volume": 0.4,
-      "volume_usd": 1695.91,
-      "open_interest": 1422.0
+      "volume": 30.5,
+      "volume_usd": 249051.47,
+      "open_interest": 1421.9
     },
     {
       "instrument_name": "BTC-26MAR27-54000-C",
-      "volume": 0.5,
-      "volume_usd": 5434.92,
-      "open_interest": 13.9
+      "volume": 14.0,
+      "volume_usd": 89959.25,
+      "open_interest": 14.8
     },
     {
       "instrument_name": "BTC-18DEC26-59000-C",
-      "volume": 0.2,
-      "volume_usd": 556.18,
+      "volume": 79.5,
+      "volume_usd": 110123.23,
       "open_interest": 54.9
     },
     {
@@ -4479,21 +4941,27 @@
     },
     {
       "instrument_name": "BTC-4DEC26-58000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 93.0
+      "volume": 306.1,
+      "volume_usd": 111741.44,
+      "open_interest": 134.8
     },
     {
       "instrument_name": "BTC-29JAN27-80000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 49.1
+      "volume": 0.2,
+      "volume_usd": 4105.59,
+      "open_interest": 49.3
     },
     {
       "instrument_name": "BTC-26FEB27-82000-P",
-      "volume": 0.3,
-      "volume_usd": 6208.59,
+      "volume": 0.0,
+      "volume_usd": 0.0,
       "open_interest": 0.3
+    },
+    {
+      "instrument_name": "BTC-5DEC26-53500-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-4DEC26-69000-P",
@@ -4502,28 +4970,28 @@
       "open_interest": 98.0
     },
     {
-      "instrument_name": "BTC-25JUN27-84000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 524.4
-    },
-    {
       "instrument_name": "BTC-26MAR27-120000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 9.9
     },
     {
-      "instrument_name": "BTC-18DEC26-54000-C",
+      "instrument_name": "BTC-25JUN27-84000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
+      "open_interest": 524.4
+    },
+    {
+      "instrument_name": "BTC-18DEC26-54000-C",
+      "volume": 109.2,
+      "volume_usd": 269418.95,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-5DEC26-59000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 33.5,
+      "volume_usd": 34165.8,
+      "open_interest": 29.9
     },
     {
       "instrument_name": "BTC-29JAN27-105000-P",
@@ -4545,15 +5013,15 @@
     },
     {
       "instrument_name": "BTC-4DEC26-69000-C",
-      "volume": 13.3,
-      "volume_usd": 88.11,
+      "volume": 2.0,
+      "volume_usd": 10.4,
       "open_interest": 608.2
     },
     {
       "instrument_name": "BTC-29JAN27-77000-C",
-      "volume": 22.0,
-      "volume_usd": 9391.36,
-      "open_interest": 135.3
+      "volume": 15.9,
+      "volume_usd": 2668.5,
+      "open_interest": 134.8
     },
     {
       "instrument_name": "BTC-24SEP27-78000-P",
@@ -4563,8 +5031,8 @@
     },
     {
       "instrument_name": "BTC-29JAN27-93000-C",
-      "volume": 1.6,
-      "volume_usd": 120.73,
+      "volume": 10.4,
+      "volume_usd": 550.69,
       "open_interest": 307.4
     },
     {
@@ -4575,21 +5043,27 @@
     },
     {
       "instrument_name": "BTC-26FEB27-66000-C",
-      "volume": 40.5,
-      "volume_usd": 122859.56,
-      "open_interest": 33.1
+      "volume": 273.9,
+      "volume_usd": 389905.4,
+      "open_interest": 59.4
     },
     {
       "instrument_name": "BTC-25DEC26-100000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 4.7,
+      "volume_usd": 224205.71,
       "open_interest": 299.7
     },
     {
       "instrument_name": "BTC-25DEC26-75000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 2219.6
+      "volume": 566.9,
+      "volume_usd": 9044608.78,
+      "open_interest": 2507.4
+    },
+    {
+      "instrument_name": "BTC-5DEC26-48000-P",
+      "volume": 11.7,
+      "volume_usd": 10479.34,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26FEB27-66000-P",
@@ -4599,21 +5073,21 @@
     },
     {
       "instrument_name": "BTC-29JAN27-102000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 0.4,
+      "volume_usd": 16703.38,
+      "open_interest": 0.4
     },
     {
       "instrument_name": "BTC-29JAN27-48000-P",
-      "volume": 4.1,
-      "volume_usd": 3840.04,
-      "open_interest": 364.5
+      "volume": 239.6,
+      "volume_usd": 795501.94,
+      "open_interest": 372.5
     },
     {
       "instrument_name": "BTC-26MAR27-76000-C",
-      "volume": 26.1,
-      "volume_usd": 40128.8,
-      "open_interest": 880.8
+      "volume": 245.7,
+      "volume_usd": 198989.44,
+      "open_interest": 890.4
     },
     {
       "instrument_name": "BTC-29JAN27-110000-P",
@@ -4623,39 +5097,39 @@
     },
     {
       "instrument_name": "BTC-25JUN27-92000-C",
-      "volume": 40.0,
-      "volume_usd": 47759.37,
-      "open_interest": 273.9
+      "volume": 42.1,
+      "volume_usd": 47172.41,
+      "open_interest": 314.0
     },
     {
-      "instrument_name": "BTC-3DEC26-54000-C",
+      "instrument_name": "BTC-18DEC26-53000-C",
+      "volume": 23.6,
+      "volume_usd": 70565.66,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-18DEC26-45000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-3DEC26-62500-C",
-      "volume": 61.1,
-      "volume_usd": 5916.32,
-      "open_interest": 9.8
-    },
-    {
       "instrument_name": "BTC-26FEB27-67000-C",
-      "volume": 2.8,
-      "volume_usd": 6955.72,
-      "open_interest": 12.5
+      "volume": 19.9,
+      "volume_usd": 28038.34,
+      "open_interest": 14.8
     },
     {
       "instrument_name": "BTC-29JAN27-65000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 839.8
+      "volume": 7.2,
+      "volume_usd": 84138.24,
+      "open_interest": 840.7
     },
     {
       "instrument_name": "BTC-5DEC26-57000-P",
-      "volume": 40.5,
-      "volume_usd": 9567.68,
-      "open_interest": 35.5
+      "volume": 120.6,
+      "volume_usd": 133758.38,
+      "open_interest": 97.8
     },
     {
       "instrument_name": "BTC-25DEC26-120000-P",
@@ -4665,21 +5139,15 @@
     },
     {
       "instrument_name": "BTC-29JAN27-74000-C",
-      "volume": 7.9,
-      "volume_usd": 5758.42,
-      "open_interest": 263.3
+      "volume": 88.1,
+      "volume_usd": 36130.87,
+      "open_interest": 267.6
     },
     {
       "instrument_name": "BTC-29JAN27-62000-P",
-      "volume": 2.0,
-      "volume_usd": 9364.05,
+      "volume": 6.5,
+      "volume_usd": 35144.28,
       "open_interest": 955.0
-    },
-    {
-      "instrument_name": "BTC-25JUN27-70000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 184.3
     },
     {
       "instrument_name": "BTC-25DEC26-220000-P",
@@ -4688,28 +5156,34 @@
       "open_interest": 0.0
     },
     {
+      "instrument_name": "BTC-25JUN27-70000-P",
+      "volume": 0.6,
+      "volume_usd": 8540.88,
+      "open_interest": 184.3
+    },
+    {
+      "instrument_name": "BTC-18DEC26-58000-C",
+      "volume": 166.7,
+      "volume_usd": 379610.7,
+      "open_interest": 103.0
+    },
+    {
       "instrument_name": "BTC-29JAN27-93000-P",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-18DEC26-58000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 3.0
-    },
-    {
       "instrument_name": "BTC-26MAR27-65000-C",
-      "volume": 2.0,
-      "volume_usd": 8432.66,
-      "open_interest": 1364.2
+      "volume": 33.9,
+      "volume_usd": 82450.12,
+      "open_interest": 1364.0
     },
     {
       "instrument_name": "BTC-26MAR27-130000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 1534.1
+      "volume": 52.8,
+      "volume_usd": 3844.95,
+      "open_interest": 1534.0
     },
     {
       "instrument_name": "BTC-25JUN27-180000-C",
@@ -4719,8 +5193,8 @@
     },
     {
       "instrument_name": "BTC-11DEC26-50000-C",
-      "volume": 0.5,
-      "volume_usd": 5613.94,
+      "volume": 48.0,
+      "volume_usd": 216581.31,
       "open_interest": 12.5
     },
     {
@@ -4731,68 +5205,74 @@
     },
     {
       "instrument_name": "BTC-24SEP27-114000-C",
-      "volume": 17.9,
-      "volume_usd": 16267.38,
+      "volume": 0.0,
+      "volume_usd": 0.0,
       "open_interest": 22.0
     },
     {
       "instrument_name": "BTC-24SEP27-78000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 38.7
+      "volume": 12.4,
+      "volume_usd": 40245.29,
+      "open_interest": 40.3
     },
     {
       "instrument_name": "BTC-29JAN27-88000-C",
-      "volume": 5.0,
-      "volume_usd": 547.0,
-      "open_interest": 195.5
+      "volume": 17.4,
+      "volume_usd": 1523.2,
+      "open_interest": 206.8
     },
     {
       "instrument_name": "BTC-26MAR27-84000-C",
-      "volume": 0.5,
-      "volume_usd": 312.54,
-      "open_interest": 839.2
+      "volume": 1.3,
+      "volume_usd": 642.07,
+      "open_interest": 839.3
     },
     {
       "instrument_name": "BTC-4DEC26-61000-P",
-      "volume": 17.1,
-      "volume_usd": 18129.92,
-      "open_interest": 420.0
+      "volume": 0.2,
+      "volume_usd": 737.16,
+      "open_interest": 419.8
     },
     {
       "instrument_name": "BTC-25JUN27-160000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.2,
+      "volume_usd": 29.93,
       "open_interest": 752.9
     },
     {
       "instrument_name": "BTC-25JUN27-170000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.4,
+      "volume_usd": 160626.5,
       "open_interest": 15.6
     },
     {
       "instrument_name": "BTC-11DEC26-68000-C",
-      "volume": 15.4,
-      "volume_usd": 2238.4,
-      "open_interest": 482.1
+      "volume": 89.9,
+      "volume_usd": 4814.71,
+      "open_interest": 492.7
     },
     {
       "instrument_name": "BTC-5DEC26-64000-C",
-      "volume": 8.7,
-      "volume_usd": 768.5,
-      "open_interest": 27.3
+      "volume": 4.3,
+      "volume_usd": 80.43,
+      "open_interest": 38.8
     },
     {
       "instrument_name": "BTC-26FEB27-76000-C",
-      "volume": 3.7,
-      "volume_usd": 3317.01,
-      "open_interest": 83.4
+      "volume": 16.6,
+      "volume_usd": 8704.78,
+      "open_interest": 88.9
+    },
+    {
+      "instrument_name": "BTC-5DEC26-47000-P",
+      "volume": 8.0,
+      "volume_usd": 6180.33,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-18DEC26-50000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 24.7,
+      "volume_usd": 102484.91,
       "open_interest": 0.0
     },
     {
@@ -4803,39 +5283,45 @@
     },
     {
       "instrument_name": "BTC-24SEP27-98000-C",
-      "volume": 0.1,
-      "volume_usd": 170.54,
+      "volume": 4.1,
+      "volume_usd": 5279.96,
       "open_interest": 30.8
     },
     {
       "instrument_name": "BTC-6DEC26-55000-C",
+      "volume": 26.0,
+      "volume_usd": 27846.64,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-25JUN27-98000-C",
+      "volume": 1.3,
+      "volume_usd": 890.5,
+      "open_interest": 182.5
+    },
+    {
+      "instrument_name": "BTC-18DEC26-48000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
-      "instrument_name": "BTC-25JUN27-98000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 183.1
-    },
-    {
       "instrument_name": "BTC-25DEC26-50000-P",
-      "volume": 1498.8,
-      "volume_usd": 662099.17,
-      "open_interest": 4984.6
-    },
-    {
-      "instrument_name": "BTC-11DEC26-66000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 1.5
+      "volume": 6711.7,
+      "volume_usd": 17741945.78,
+      "open_interest": 5578.6
     },
     {
       "instrument_name": "BTC-11DEC26-75000-C",
-      "volume": 34.3,
-      "volume_usd": 801.98,
-      "open_interest": 375.7
+      "volume": 34.0,
+      "volume_usd": 538.97,
+      "open_interest": 377.3
+    },
+    {
+      "instrument_name": "BTC-11DEC26-66000-P",
+      "volume": 0.1,
+      "volume_usd": 713.2,
+      "open_interest": 1.4
     },
     {
       "instrument_name": "BTC-29JAN27-94000-P",
@@ -4845,21 +5331,21 @@
     },
     {
       "instrument_name": "BTC-6DEC26-61000-C",
-      "volume": 193.1,
-      "volume_usd": 99232.45,
-      "open_interest": 0.0
+      "volume": 53.9,
+      "volume_usd": 10695.78,
+      "open_interest": 209.3
     },
     {
       "instrument_name": "BTC-24SEP27-60000-P",
-      "volume": 0.2,
-      "volume_usd": 1621.69,
+      "volume": 3.7,
+      "volume_usd": 42096.55,
       "open_interest": 435.4
     },
     {
       "instrument_name": "BTC-29JAN27-78000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 561.3
+      "volume": 186.4,
+      "volume_usd": 35144.42,
+      "open_interest": 360.9
     },
     {
       "instrument_name": "BTC-11DEC26-75000-P",
@@ -4869,9 +5355,9 @@
     },
     {
       "instrument_name": "BTC-25DEC26-54000-P",
-      "volume": 138.7,
-      "volume_usd": 127888.54,
-      "open_interest": 3154.8
+      "volume": 1370.0,
+      "volume_usd": 3065428.24,
+      "open_interest": 3194.1
     },
     {
       "instrument_name": "BTC-24SEP27-40000-C",
@@ -4887,21 +5373,15 @@
     },
     {
       "instrument_name": "BTC-26MAR27-78000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.3,
+      "volume_usd": 7591.36,
       "open_interest": 560.0
     },
     {
       "instrument_name": "BTC-25DEC26-59000-C",
-      "volume": 3.6,
-      "volume_usd": 12002.74,
-      "open_interest": 0.0
-    },
-    {
-      "instrument_name": "BTC-3DEC26-56500-P",
-      "volume": 22.0,
-      "volume_usd": 1402.13,
-      "open_interest": 51.5
+      "volume": 199.6,
+      "volume_usd": 309102.52,
+      "open_interest": 39.8
     },
     {
       "instrument_name": "BTC-25DEC26-108000-C",
@@ -4911,15 +5391,15 @@
     },
     {
       "instrument_name": "BTC-24SEP27-55000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.6,
+      "volume_usd": 6667.82,
       "open_interest": 129.9
     },
     {
       "instrument_name": "BTC-25DEC26-60000-P",
-      "volume": 1088.3,
-      "volume_usd": 2850994.48,
-      "open_interest": 6861.9
+      "volume": 435.3,
+      "volume_usd": 1930457.41,
+      "open_interest": 6612.8
     },
     {
       "instrument_name": "BTC-24SEP27-106000-P",
@@ -4929,8 +5409,8 @@
     },
     {
       "instrument_name": "BTC-25JUN27-58000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 8.2,
+      "volume_usd": 64291.16,
       "open_interest": 25.8
     },
     {
@@ -4940,10 +5420,10 @@
       "open_interest": 10.0
     },
     {
-      "instrument_name": "BTC-3DEC26-66000-C",
-      "volume": 43.2,
-      "volume_usd": 262.35,
-      "open_interest": 69.1
+      "instrument_name": "BTC-29JAN27-42000-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26MAR27-190000-P",
@@ -4959,9 +5439,9 @@
     },
     {
       "instrument_name": "BTC-11DEC26-67000-C",
-      "volume": 15.7,
-      "volume_usd": 2596.81,
-      "open_interest": 311.0
+      "volume": 91.3,
+      "volume_usd": 8963.21,
+      "open_interest": 281.0
     },
     {
       "instrument_name": "BTC-25DEC26-88000-P",
@@ -4971,15 +5451,15 @@
     },
     {
       "instrument_name": "BTC-29JAN27-68000-P",
-      "volume": 1.0,
-      "volume_usd": 8442.99,
-      "open_interest": 223.5
+      "volume": 4.9,
+      "volume_usd": 46418.53,
+      "open_interest": 224.4
     },
     {
       "instrument_name": "BTC-4DEC26-60000-C",
-      "volume": 614.9,
-      "volume_usd": 455351.26,
-      "open_interest": 648.5
+      "volume": 490.8,
+      "volume_usd": 149456.4,
+      "open_interest": 1123.4
     },
     {
       "instrument_name": "BTC-25DEC26-96000-P",
@@ -4995,27 +5475,27 @@
     },
     {
       "instrument_name": "BTC-25DEC26-90000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 5711.9
+      "volume": 7.7,
+      "volume_usd": 130.39,
+      "open_interest": 5707.4
     },
     {
       "instrument_name": "BTC-26MAR27-66000-C",
-      "volume": 31.7,
-      "volume_usd": 126011.03,
-      "open_interest": 386.7
+      "volume": 313.7,
+      "volume_usd": 608638.93,
+      "open_interest": 387.0
     },
     {
       "instrument_name": "BTC-25JUN27-62000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 32.2,
+      "volume_usd": 368996.0,
       "open_interest": 915.7
     },
     {
       "instrument_name": "BTC-11DEC26-58000-C",
-      "volume": 53.5,
-      "volume_usd": 186485.67,
-      "open_interest": 138.5
+      "volume": 251.2,
+      "volume_usd": 243640.44,
+      "open_interest": 152.7
     },
     {
       "instrument_name": "BTC-4DEC26-71000-P",
@@ -5025,21 +5505,21 @@
     },
     {
       "instrument_name": "BTC-24SEP27-118000-C",
-      "volume": 0.2,
-      "volume_usd": 137.86,
-      "open_interest": 21.9
+      "volume": 10.4,
+      "volume_usd": 6864.35,
+      "open_interest": 22.0
     },
     {
       "instrument_name": "BTC-29JAN27-92000-C",
-      "volume": 0.4,
-      "volume_usd": 28.84,
-      "open_interest": 105.7
+      "volume": 1.9,
+      "volume_usd": 85.57,
+      "open_interest": 105.8
     },
     {
       "instrument_name": "BTC-29JAN27-51000-P",
-      "volume": 56.5,
-      "volume_usd": 73412.48,
-      "open_interest": 160.7
+      "volume": 113.7,
+      "volume_usd": 383628.11,
+      "open_interest": 183.8
     },
     {
       "instrument_name": "BTC-26MAR27-200000-P",
@@ -5049,39 +5529,33 @@
     },
     {
       "instrument_name": "BTC-26MAR27-45000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.4,
+      "volume_usd": 5127.57,
       "open_interest": 34.8
     },
     {
       "instrument_name": "BTC-24SEP27-55000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.8,
+      "volume_usd": 7011.02,
       "open_interest": 162.2
     },
     {
       "instrument_name": "BTC-26FEB27-54000-P",
-      "volume": 7.9,
-      "volume_usd": 20566.9,
-      "open_interest": 5.6
+      "volume": 18.3,
+      "volume_usd": 90268.81,
+      "open_interest": 13.6
     },
     {
       "instrument_name": "BTC-5DEC26-62500-C",
-      "volume": 12.3,
-      "volume_usd": 4596.62,
-      "open_interest": 33.0
+      "volume": 14.6,
+      "volume_usd": 1139.69,
+      "open_interest": 45.4
     },
     {
       "instrument_name": "BTC-29JAN27-73000-P",
-      "volume": 0.1,
-      "volume_usd": 1217.64,
+      "volume": 5.6,
+      "volume_usd": 114313.6,
       "open_interest": 91.1
-    },
-    {
-      "instrument_name": "BTC-29JAN27-71000-C",
-      "volume": 56.5,
-      "volume_usd": 61519.56,
-      "open_interest": 839.1
     },
     {
       "instrument_name": "BTC-26MAR27-160000-C",
@@ -5090,22 +5564,40 @@
       "open_interest": 1058.9
     },
     {
+      "instrument_name": "BTC-29JAN27-71000-C",
+      "volume": 111.3,
+      "volume_usd": 57422.79,
+      "open_interest": 838.8
+    },
+    {
+      "instrument_name": "BTC-7DEC26-53500-P",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-18DEC26-55000-P",
-      "volume": 60.9,
-      "volume_usd": 53529.82,
-      "open_interest": 170.2
+      "volume": 103.3,
+      "volume_usd": 258926.67,
+      "open_interest": 172.7
     },
     {
       "instrument_name": "BTC-25DEC26-66000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 91.2,
+      "volume_usd": 911786.55,
       "open_interest": 1409.5
     },
     {
       "instrument_name": "BTC-29JAN27-79000-C",
-      "volume": 60.0,
-      "volume_usd": 18217.55,
-      "open_interest": 220.9
+      "volume": 54.8,
+      "volume_usd": 10666.88,
+      "open_interest": 210.1
+    },
+    {
+      "instrument_name": "BTC-25JUN27-75000-C",
+      "volume": 241.9,
+      "volume_usd": 522904.58,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-29JAN27-120000-P",
@@ -5115,8 +5607,8 @@
     },
     {
       "instrument_name": "BTC-29JAN27-61000-C",
-      "volume": 2.7,
-      "volume_usd": 10703.36,
+      "volume": 1128.8,
+      "volume_usd": 1838867.13,
       "open_interest": 127.1
     },
     {
@@ -5150,6 +5642,18 @@
       "open_interest": 0.1
     },
     {
+      "instrument_name": "BTC-26FEB27-35000-C",
+      "volume": 0.0,
+      "volume_usd": 0.0,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-5DEC26-56500-P",
+      "volume": 1.1,
+      "volume_usd": 2515.02,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-25DEC26-120000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
@@ -5157,92 +5661,98 @@
     },
     {
       "instrument_name": "BTC-11DEC26-65000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 4.9
+      "volume": 0.2,
+      "volume_usd": 1193.03,
+      "open_interest": 5.1
     },
     {
       "instrument_name": "BTC-26MAR27-72000-P",
-      "volume": 0.1,
-      "volume_usd": 1258.36,
-      "open_interest": 634.0
+      "volume": 12.2,
+      "volume_usd": 195274.41,
+      "open_interest": 633.9
+    },
+    {
+      "instrument_name": "BTC-11DEC26-48000-P",
+      "volume": 45.9,
+      "volume_usd": 72688.78,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-5DEC26-59500-P",
-      "volume": 12.9,
-      "volume_usd": 10458.81,
-      "open_interest": 10.3
+      "volume": 16.1,
+      "volume_usd": 12890.14,
+      "open_interest": 22.0
     },
     {
       "instrument_name": "BTC-11DEC26-52000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 130.5,
+      "volume_usd": 421149.06,
       "open_interest": 2.0
     },
     {
       "instrument_name": "BTC-24SEP27-65000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 14.6,
+      "volume_usd": 92352.43,
       "open_interest": 84.3
     },
     {
       "instrument_name": "BTC-25DEC26-150000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.1,
+      "volume_usd": 0.52,
       "open_interest": 1713.9
     },
     {
       "instrument_name": "BTC-24SEP27-88000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.3,
+      "volume_usd": 10763.2,
       "open_interest": 2.4
     },
     {
       "instrument_name": "BTC-26FEB27-85000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.2,
+      "volume_usd": 6177.1,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25JUN27-190000-C",
-      "volume": 0.2,
-      "volume_usd": 9.65,
+      "volume": 115.9,
+      "volume_usd": 5729.47,
       "open_interest": 377.6
     },
     {
       "instrument_name": "BTC-26MAR27-58000-P",
-      "volume": 3.0,
-      "volume_usd": 13357.11,
-      "open_interest": 358.6
+      "volume": 56.8,
+      "volume_usd": 297593.31,
+      "open_interest": 360.4
     },
     {
       "instrument_name": "BTC-11DEC26-68000-P",
-      "volume": 1.2,
-      "volume_usd": 8335.22,
+      "volume": 0.0,
+      "volume_usd": 0.0,
       "open_interest": 0.5
     },
     {
       "instrument_name": "BTC-25JUN27-100000-C",
-      "volume": 70.2,
-      "volume_usd": 57281.67,
-      "open_interest": 329.9
+      "volume": 9.6,
+      "volume_usd": 6790.36,
+      "open_interest": 320.6
     },
     {
       "instrument_name": "BTC-25DEC26-66000-C",
-      "volume": 97.6,
-      "volume_usd": 80944.69,
-      "open_interest": 1512.4
+      "volume": 91.3,
+      "volume_usd": 27882.67,
+      "open_interest": 1496.9
     },
     {
       "instrument_name": "BTC-25DEC26-102000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.1,
+      "volume_usd": 0.59,
       "open_interest": 494.7
     },
     {
       "instrument_name": "BTC-26MAR27-104000-C",
-      "volume": 1.1,
-      "volume_usd": 161.43,
+      "volume": 0.7,
+      "volume_usd": 124.26,
       "open_interest": 130.4
     },
     {
@@ -5259,8 +5769,8 @@
     },
     {
       "instrument_name": "BTC-26MAR27-80000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.1,
+      "volume_usd": 2667.12,
       "open_interest": 587.6
     },
     {
@@ -5271,39 +5781,45 @@
     },
     {
       "instrument_name": "BTC-18DEC26-66000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.8,
+      "volume_usd": 5646.91,
       "open_interest": 0.9
     },
     {
-      "instrument_name": "BTC-3DEC26-56000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
-    },
-    {
       "instrument_name": "BTC-6DEC26-55000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 0.0
+      "volume": 80.1,
+      "volume_usd": 174750.18,
+      "open_interest": 16.1
     },
     {
       "instrument_name": "BTC-4DEC26-70000-C",
-      "volume": 2.2,
-      "volume_usd": 15.63,
+      "volume": 3.8,
+      "volume_usd": 20.21,
       "open_interest": 940.2
     },
     {
+      "instrument_name": "BTC-7DEC26-54500-P",
+      "volume": 55.7,
+      "volume_usd": 51946.88,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-5DEC26-60500-C",
-      "volume": 26.9,
-      "volume_usd": 26004.15,
-      "open_interest": 23.5
+      "volume": 24.7,
+      "volume_usd": 3391.39,
+      "open_interest": 30.8
     },
     {
       "instrument_name": "BTC-29JAN27-55000-C",
+      "volume": 26.3,
+      "volume_usd": 114564.47,
+      "open_interest": 5.2
+    },
+    {
+      "instrument_name": "BTC-5DEC26-49000-C",
       "volume": 0.0,
       "volume_usd": 0.0,
-      "open_interest": 5.2
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-4DEC26-74000-C",
@@ -5325,15 +5841,15 @@
     },
     {
       "instrument_name": "BTC-5DEC26-63500-C",
-      "volume": 6.6,
-      "volume_usd": 1028.56,
-      "open_interest": 5.8
+      "volume": 12.2,
+      "volume_usd": 698.72,
+      "open_interest": 27.4
     },
     {
       "instrument_name": "BTC-4DEC26-65000-P",
-      "volume": 2.9,
-      "volume_usd": 15746.59,
-      "open_interest": 69.6
+      "volume": 13.2,
+      "volume_usd": 74926.61,
+      "open_interest": 66.3
     },
     {
       "instrument_name": "BTC-29JAN27-81000-P",
@@ -5343,21 +5859,21 @@
     },
     {
       "instrument_name": "BTC-25JUN27-52000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.8,
+      "volume_usd": 6840.18,
       "open_interest": 12.6
     },
     {
       "instrument_name": "BTC-18DEC26-66000-C",
-      "volume": 569.8,
-      "volume_usd": 362711.58,
-      "open_interest": 823.0
+      "volume": 32.2,
+      "volume_usd": 7334.83,
+      "open_interest": 823.5
     },
     {
       "instrument_name": "BTC-29JAN27-82000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 423.0
+      "volume": 2.4,
+      "volume_usd": 269.04,
+      "open_interest": 422.8
     },
     {
       "instrument_name": "BTC-18DEC26-64000-P",
@@ -5366,28 +5882,52 @@
       "open_interest": 1.0
     },
     {
-      "instrument_name": "BTC-3DEC26-57500-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "instrument_name": "BTC-5DEC26-40000-P",
+      "volume": 55.3,
+      "volume_usd": 6665.64,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-6DEC26-53500-C",
+      "volume": 0.4,
+      "volume_usd": 392.06,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-26MAR27-112000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 0.2,
+      "volume_usd": 20.21,
       "open_interest": 88.0
     },
     {
+      "instrument_name": "BTC-6DEC26-50000-P",
+      "volume": 58.6,
+      "volume_usd": 72119.81,
+      "open_interest": 0.0
+    },
+    {
+      "instrument_name": "BTC-5DEC26-50000-C",
+      "volume": 7.4,
+      "volume_usd": 26012.25,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-29JAN27-108000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 6.0,
+      "volume_usd": 178.51,
       "open_interest": 166.3
     },
     {
       "instrument_name": "BTC-4DEC26-72000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.4,
+      "volume_usd": 27923.9,
       "open_interest": 22.7
+    },
+    {
+      "instrument_name": "BTC-7DEC26-48000-C",
+      "volume": 4.4,
+      "volume_usd": 23212.39,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-29JAN27-89000-P",
@@ -5397,15 +5937,21 @@
     },
     {
       "instrument_name": "BTC-24SEP27-45000-P",
-      "volume": 0.6,
-      "volume_usd": 1956.17,
+      "volume": 866.7,
+      "volume_usd": 4794204.5,
       "open_interest": 68.7
     },
     {
       "instrument_name": "BTC-25DEC26-76000-C",
-      "volume": 61.9,
-      "volume_usd": 4833.43,
-      "open_interest": 1238.2
+      "volume": 54.0,
+      "volume_usd": 3165.21,
+      "open_interest": 1245.1
+    },
+    {
+      "instrument_name": "BTC-11DEC26-53000-C",
+      "volume": 0.5,
+      "volume_usd": 1208.95,
+      "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-4DEC26-75000-P",
@@ -5415,8 +5961,8 @@
     },
     {
       "instrument_name": "BTC-25JUN27-86000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 20.4,
+      "volume_usd": 644268.91,
       "open_interest": 41.4
     },
     {
@@ -5427,9 +5973,9 @@
     },
     {
       "instrument_name": "BTC-29JAN27-67000-C",
-      "volume": 2.1,
-      "volume_usd": 4080.75,
-      "open_interest": 736.6
+      "volume": 28.6,
+      "volume_usd": 34075.6,
+      "open_interest": 739.9
     },
     {
       "instrument_name": "BTC-24SEP27-115000-P",
@@ -5438,39 +5984,45 @@
       "open_interest": 17.0
     },
     {
-      "instrument_name": "BTC-24SEP27-220000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 255.5
-    },
-    {
-      "instrument_name": "BTC-25DEC26-88000-C",
-      "volume": 33.4,
-      "volume_usd": 608.74,
-      "open_interest": 4503.1
-    },
-    {
-      "instrument_name": "BTC-29JAN27-84000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 103.6
-    },
-    {
-      "instrument_name": "BTC-29JAN27-46000-C",
+      "instrument_name": "BTC-6DEC26-52500-C",
       "volume": 0.0,
       "volume_usd": 0.0,
       "open_interest": 0.0
     },
     {
+      "instrument_name": "BTC-24SEP27-220000-C",
+      "volume": 0.3,
+      "volume_usd": 39.75,
+      "open_interest": 255.5
+    },
+    {
+      "instrument_name": "BTC-25DEC26-88000-C",
+      "volume": 70.0,
+      "volume_usd": 1164.83,
+      "open_interest": 4502.7
+    },
+    {
+      "instrument_name": "BTC-29JAN27-84000-C",
+      "volume": 7.5,
+      "volume_usd": 774.42,
+      "open_interest": 102.8
+    },
+    {
+      "instrument_name": "BTC-29JAN27-46000-C",
+      "volume": 9.1,
+      "volume_usd": 84187.93,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-25JUN27-56000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 118.1
+      "volume": 28.6,
+      "volume_usd": 258415.97,
+      "open_interest": 118.2
     },
     {
       "instrument_name": "BTC-4DEC26-57500-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 122.1,
+      "volume_usd": 27995.49,
       "open_interest": 0.0
     },
     {
@@ -5487,21 +6039,21 @@
     },
     {
       "instrument_name": "BTC-5DEC26-57000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 11.2,
+      "volume_usd": 5314.19,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-4DEC26-57000-P",
-      "volume": 37.6,
-      "volume_usd": 6099.35,
-      "open_interest": 339.5
+      "volume": 956.7,
+      "volume_usd": 414490.3,
+      "open_interest": 655.4
     },
     {
       "instrument_name": "BTC-29JAN27-70000-P",
-      "volume": 525.8,
-      "volume_usd": 5328502.78,
-      "open_interest": 660.3
+      "volume": 11.0,
+      "volume_usd": 206576.56,
+      "open_interest": 736.5
     },
     {
       "instrument_name": "BTC-24SEP27-130000-P",
@@ -5511,9 +6063,9 @@
     },
     {
       "instrument_name": "BTC-25DEC26-85000-C",
-      "volume": 2.1,
-      "volume_usd": 50.79,
-      "open_interest": 2717.9
+      "volume": 8.9,
+      "volume_usd": 223.21,
+      "open_interest": 2717.5
     },
     {
       "instrument_name": "BTC-25DEC26-98000-P",
@@ -5522,43 +6074,55 @@
       "open_interest": 4.2
     },
     {
+      "instrument_name": "BTC-29JAN27-42000-P",
+      "volume": 12.5,
+      "volume_usd": 22398.7,
+      "open_interest": 0.0
+    },
+    {
       "instrument_name": "BTC-26FEB27-54000-C",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 15.0,
+      "volume_usd": 79652.25,
       "open_interest": 0.0
     },
     {
       "instrument_name": "BTC-25DEC26-78000-C",
-      "volume": 28.7,
-      "volume_usd": 1684.79,
-      "open_interest": 2378.2
+      "volume": 112.1,
+      "volume_usd": 5830.59,
+      "open_interest": 2377.9
     },
     {
       "instrument_name": "BTC-24SEP27-68000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
+      "volume": 1.0,
+      "volume_usd": 18520.87,
       "open_interest": 30.3
     },
     {
       "instrument_name": "BTC-26FEB27-53000-P",
-      "volume": 0.0,
-      "volume_usd": 0.0,
-      "open_interest": 7.2
+      "volume": 56.7,
+      "volume_usd": 286686.97,
+      "open_interest": 12.6
     },
     {
       "instrument_name": "BTC-26MAR27-75000-P",
-      "volume": 0.3,
-      "volume_usd": 4716.24,
+      "volume": 15.2,
+      "volume_usd": 302169.36,
       "open_interest": 134.0
     },
     {
       "instrument_name": "BTC-29JAN27-59000-P",
-      "volume": 8.3,
-      "volume_usd": 29217.53,
-      "open_interest": 78.2
+      "volume": 161.7,
+      "volume_usd": 626220.69,
+      "open_interest": 328.1
+    },
+    {
+      "instrument_name": "BTC-5DEC26-45000-P",
+      "volume": 355.1,
+      "volume_usd": 165494.06,
+      "open_interest": 0.0
     }
   ],
-  "btc_index_price": 59697.89,
+  "btc_index_price": 52567.23,
   "btc_weekly_ranges": [
     {
       "week_start": "2026-09-28",
@@ -5627,115 +6191,11 @@
       "week_start": "2026-11-30",
       "open": 59617.0,
       "high": 61459.5,
-      "low": 57745.0,
-      "close": 59697.89
+      "low": 50652.5,
+      "close": 52567.23
     }
   ],
   "btc_h1_candles": [
-    {
-      "ts_utc": "2026-11-22T11:00:00Z",
-      "close": 60970.5
-    },
-    {
-      "ts_utc": "2026-11-22T12:00:00Z",
-      "close": 60777.5
-    },
-    {
-      "ts_utc": "2026-11-22T13:00:00Z",
-      "close": 60655.0
-    },
-    {
-      "ts_utc": "2026-11-22T14:00:00Z",
-      "close": 60841.0
-    },
-    {
-      "ts_utc": "2026-11-22T15:00:00Z",
-      "close": 60794.0
-    },
-    {
-      "ts_utc": "2026-11-22T16:00:00Z",
-      "close": 61174.5
-    },
-    {
-      "ts_utc": "2026-11-22T17:00:00Z",
-      "close": 60740.0
-    },
-    {
-      "ts_utc": "2026-11-22T18:00:00Z",
-      "close": 60673.0
-    },
-    {
-      "ts_utc": "2026-11-22T19:00:00Z",
-      "close": 60648.5
-    },
-    {
-      "ts_utc": "2026-11-22T20:00:00Z",
-      "close": 60832.0
-    },
-    {
-      "ts_utc": "2026-11-22T21:00:00Z",
-      "close": 60856.0
-    },
-    {
-      "ts_utc": "2026-11-22T22:00:00Z",
-      "close": 61015.5
-    },
-    {
-      "ts_utc": "2026-11-22T23:00:00Z",
-      "close": 61178.5
-    },
-    {
-      "ts_utc": "2026-11-23T00:00:00Z",
-      "close": 61261.5
-    },
-    {
-      "ts_utc": "2026-11-23T01:00:00Z",
-      "close": 60782.5
-    },
-    {
-      "ts_utc": "2026-11-23T02:00:00Z",
-      "close": 60507.0
-    },
-    {
-      "ts_utc": "2026-11-23T03:00:00Z",
-      "close": 61204.0
-    },
-    {
-      "ts_utc": "2026-11-23T04:00:00Z",
-      "close": 61158.5
-    },
-    {
-      "ts_utc": "2026-11-23T05:00:00Z",
-      "close": 61605.0
-    },
-    {
-      "ts_utc": "2026-11-23T06:00:00Z",
-      "close": 61400.0
-    },
-    {
-      "ts_utc": "2026-11-23T07:00:00Z",
-      "close": 61385.0
-    },
-    {
-      "ts_utc": "2026-11-23T08:00:00Z",
-      "close": 61436.0
-    },
-    {
-      "ts_utc": "2026-11-23T09:00:00Z",
-      "close": 61366.5
-    },
-    {
-      "ts_utc": "2026-11-23T10:00:00Z",
-      "close": 61358.0
-    },
-    {
-      "ts_utc": "2026-11-23T11:00:00Z",
-      "close": 61359.5
-    },
-    {
-      "ts_utc": "2026-11-23T12:00:00Z",
-      "close": 61248.5
-    },
     {
       "ts_utc": "2026-11-23T13:00:00Z",
       "close": 63800.0
@@ -6594,7 +7054,111 @@
     },
     {
       "ts_utc": "2026-12-02T11:00:00Z",
-      "close": 59717.0
+      "close": 59972.5
+    },
+    {
+      "ts_utc": "2026-12-02T12:00:00Z",
+      "close": 59970.5
+    },
+    {
+      "ts_utc": "2026-12-02T13:00:00Z",
+      "close": 59793.0
+    },
+    {
+      "ts_utc": "2026-12-02T14:00:00Z",
+      "close": 59548.0
+    },
+    {
+      "ts_utc": "2026-12-02T15:00:00Z",
+      "close": 59647.0
+    },
+    {
+      "ts_utc": "2026-12-02T16:00:00Z",
+      "close": 59699.5
+    },
+    {
+      "ts_utc": "2026-12-02T17:00:00Z",
+      "close": 59509.0
+    },
+    {
+      "ts_utc": "2026-12-02T18:00:00Z",
+      "close": 59352.0
+    },
+    {
+      "ts_utc": "2026-12-02T19:00:00Z",
+      "close": 59757.0
+    },
+    {
+      "ts_utc": "2026-12-02T20:00:00Z",
+      "close": 59601.0
+    },
+    {
+      "ts_utc": "2026-12-02T21:00:00Z",
+      "close": 59094.0
+    },
+    {
+      "ts_utc": "2026-12-02T22:00:00Z",
+      "close": 59129.5
+    },
+    {
+      "ts_utc": "2026-12-02T23:00:00Z",
+      "close": 58852.0
+    },
+    {
+      "ts_utc": "2026-12-03T00:00:00Z",
+      "close": 59191.5
+    },
+    {
+      "ts_utc": "2026-12-03T01:00:00Z",
+      "close": 59462.0
+    },
+    {
+      "ts_utc": "2026-12-03T02:00:00Z",
+      "close": 59250.5
+    },
+    {
+      "ts_utc": "2026-12-03T03:00:00Z",
+      "close": 59311.5
+    },
+    {
+      "ts_utc": "2026-12-03T04:00:00Z",
+      "close": 58608.5
+    },
+    {
+      "ts_utc": "2026-12-03T05:00:00Z",
+      "close": 56724.0
+    },
+    {
+      "ts_utc": "2026-12-03T06:00:00Z",
+      "close": 56898.5
+    },
+    {
+      "ts_utc": "2026-12-03T07:00:00Z",
+      "close": 56072.5
+    },
+    {
+      "ts_utc": "2026-12-03T08:00:00Z",
+      "close": 55797.5
+    },
+    {
+      "ts_utc": "2026-12-03T09:00:00Z",
+      "close": 51635.0
+    },
+    {
+      "ts_utc": "2026-12-03T10:00:00Z",
+      "close": 52773.0
+    },
+    {
+      "ts_utc": "2026-12-03T11:00:00Z",
+      "close": 52393.5
+    },
+    {
+      "ts_utc": "2026-12-03T12:00:00Z",
+      "close": 51241.0
+    },
+    {
+      "ts_utc": "2026-12-03T13:00:00Z",
+      "close": 52517.5
     }
   ]
 }
